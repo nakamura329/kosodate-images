@@ -1,0 +1,77 @@
+# Instagram への自動投稿（パソコンを切っていても出るように。2026-12-21）
+# 時間は日本時間。GitHub の時計は日本より9時間おそい（UTC）ので、9時間引いて書いている。
+# 混んでいると数分〜数十分おくれることがあるので、30分後にもう一度動かす（出し済みのものは出さない）。
+name: 自動投稿
+
+on:
+  schedule:
+    - cron: "31 22 * * 0-4"   # 平日 朝7時31分：朝のフィード
+    - cron: "6 23 * * 0-4"    # 　〃 もう一度（8時6分）
+    - cron: "2 23 * * *"      # 毎日 朝8時2分：朝のストーリーズ
+    - cron: "33 23 * * *"     # 　〃 もう一度（8時33分）
+    - cron: "2 9 * * *"       # 毎日 夕方18時2分：夕方のストーリーズ
+    - cron: "33 9 * * *"      # 　〃 もう一度（18時33分）
+    - cron: "2 12 * * *"      # 毎日 夜21時2分：夜のフィード
+    - cron: "33 12 * * *"     # 　〃 もう一度（21時33分）
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "どの時間の分か（am=朝のフィード, morning=朝のストーリーズ, evening=夕方のストーリーズ, night=夜のフィード）"
+        required: true
+        default: night
+      dry:
+        description: "ためし（true なら Instagram には送らない）"
+        required: true
+        default: "true"
+      today:
+        description: "ためしのときだけ：日付を仮に変える（例 2026-12-22）。空なら今日"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests beautifulsoup4
+      - name: どの時間の分かを決める
+        run: |
+          case "${{ github.event.schedule }}" in
+            "31 22 * * 0-4"|"6 23 * * 0-4") echo "SLOT=am" >> "$GITHUB_ENV" ;;
+            "2 23 * * *"|"33 23 * * *") echo "SLOT=morning" >> "$GITHUB_ENV" ;;
+            "2 9 * * *"|"33 9 * * *") echo "SLOT=evening" >> "$GITHUB_ENV" ;;
+            "2 12 * * *"|"33 12 * * *") echo "SLOT=night" >> "$GITHUB_ENV" ;;
+            *) echo "SLOT=${{ inputs.slot }}" >> "$GITHUB_ENV"
+               echo "DRY=${{ inputs.dry }}" >> "$GITHUB_ENV"
+               echo "TODAY=${{ inputs.today }}" >> "$GITHUB_ENV" ;;
+          esac
+      - name: 投稿する
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_API_VERSION: ${{ secrets.INSTAGRAM_API_VERSION }}
+          IMAGE_BASE_URL: https://nakamura329.github.io/kosodate-images
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python bot/post.py
+      - name: 出したものを記録する
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain posted.json)" ]; then
+            git config user.name "kosodate-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add posted.json
+            git commit -q -m "投稿の記録（$SLOT）"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
+          fi

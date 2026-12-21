@@ -1,0 +1,6355 @@
+{
+ "made_at": "2026-12-21T21:31:38",
+ "jobs": [
+  {
+   "date": "2026-12-21",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-21_締め切りまとめ",
+   "story": null,
+   "type": "deadline",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_01.jpg",
+     "sha256": "a674238267c803f35747a00a5cd197f70f1e36cecbf1890a6f46b30692c17845"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_02.jpg",
+     "sha256": "be6177eb0500edab99ac99ee8910083931a6006f87396a2bb203d9a1e2839df2"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_03.jpg",
+     "sha256": "9503454e2582f99f3f305c6c023d0c834d3e3cf719a3639bdf65913ef02d5340"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_04.jpg",
+     "sha256": "569cc8e05a958a6e5a34d9353e181288f710ee078d64544b2454d965da088d98"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_05.jpg",
+     "sha256": "7120ff1846759644cef1a66951aeb0a6923b04146b27fff82cf94d6f3b2c9ee0"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_06.jpg",
+     "sha256": "3224b378710c92a2b805c8eff98998d95160bfd263772f6208e939072d60319e"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_07.jpg",
+     "sha256": "1352aaaed5d1f9ce697d1507c6d3da3a2f6682ad428a4e49ccbfcbb5ff938b10"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_08.jpg",
+     "sha256": "4f291b2959c6851321c6a11b4604009737cacaee41a3d8c8dd33b5e13042d23a"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_09.jpg",
+     "sha256": "a896842b017a5f050358a4deaf73fb15248546cb003ef2fe035568411b49e8e2"
+    },
+    {
+     "path": "2026-12-21_締め切りまとめ/jpg/slide_10.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "板橋区で申請するとお金が戻る子育て支援。締め切りが近い順です\n\n・1月8日(金)：里帰り出産等による妊婦健康診査等助成金。都外の病院や助産所などで健診を受けて、受診票が使えなかった方へ（確定申告に使う方の締め切り）\n・3月8日(月)：認証保育所等の保育料負担軽減助成。認証保育所・対象のベビーホテルに通う方へ（認可保育園・認定こども園などは対象外）\n・3月8日(月)：認可外保育施設の保育料負担軽減助成。企業主導型も含む認可外保育施設の0〜2歳児クラスの方へ\n・保育料の助成は電子申請（スマホ・パソコンから）が基本。締め切り後は通信障害などでも受付なしなので早めに\n・問い合わせ：里帰りの助成は健康推進課 母子保健係（03-3579-2313）、保育料の助成は保育サービス課 民間保育第二係（03-3579-2494）\n\n【知っておくと助かる】\n・里帰り助成の持ち物は？\n・子どもの医療費の払戻しもしたい\n・保育料の助成はいつ振り込まれる？\n・3月8日ギリギリに電子申請しても大丈夫？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区で子育て中のママ・パパへ、申請の締め切りが近い給付・助成・子育て支援をお知らせしています\n\n出典：板橋区公式サイト（12月20日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #里帰り出産 #保育料 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/10枚目。表紙：申請するとお金が戻る支援の締め切り（1/8 里帰り出産の健診費用・3/8 認証保育所の保育料・3/8 認可外は月4万円まで）",
+    "板橋区の子育て情報 2/10枚目。締め切りが一番近い支援：里帰り出産等による妊婦健康診査等助成金",
+    "板橋区の子育て情報 3/10枚目。締め切りが一番近い支援：申請の締め切りと申請のしかた",
+    "板橋区の子育て情報 4/10枚目。保育料の助成 その1：認証保育所等の保育料負担軽減助成",
+    "板橋区の子育て情報 5/10枚目。保育料の助成 その1：申請の締め切りと申請のしかた",
+    "板橋区の子育て情報 6/10枚目。保育料の助成 その2：認可外保育施設の保育料負担軽減助成",
+    "板橋区の子育て情報 7/10枚目。保育料の助成：対象になる園・ならない園",
+    "板橋区の子育て情報 8/10枚目。申請の前にここだけチェック",
+    "板橋区の子育て情報 9/10枚目。知っておくと助かる：振り込みと締め切りの注意",
+    "板橋区の子育て情報 10/10枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "deadline-ninsho-hoikuryo-r8",
+     "title": "認証保育所等保育料負担軽減助成制度（令和8年度）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056859.html"
+     ],
+     "need": [
+      "03-3579-2494",
+      "10",
+      "10月",
+      "120時間",
+      "12月",
+      "2歳",
+      "34,300円",
+      "36,700円",
+      "3月",
+      "40,300円",
+      "45,700円",
+      "4月",
+      "5月",
+      "5歳",
+      "77,000円",
+      "80,000円",
+      "8年",
+      "8日",
+      "9年",
+      "9月"
+     ],
+     "dates": [
+      [
+       "2026年6月1日",
+       "6月1日",
+       "1日（月曜日）",
+       "1日(月曜日)",
+       "令和8年6月1日"
+      ],
+      [
+       "2026年9月7日",
+       "9月7日",
+       "7日（月曜日）",
+       "7日(月曜日)",
+       "令和8年9月7日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ]
+     ]
+    },
+    {
+     "id": "deadline-ninkagai-hoikuryo-r8",
+     "title": "認可外保育施設保育料負担軽減助成制度（令和8年度）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056393.html"
+     ],
+     "need": [
+      "03-3579-2494",
+      "10",
+      "12月",
+      "2歳",
+      "3月",
+      "40,000円",
+      "48時間",
+      "4月",
+      "5月",
+      "5歳",
+      "8年",
+      "8日",
+      "9年",
+      "9月"
+     ],
+     "dates": [
+      [
+       "2026年9月7日",
+       "9月7日",
+       "7日（月曜日）",
+       "7日(月曜日)",
+       "令和8年9月7日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056859.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056393.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1221_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1221_1_お知らせ.jpg",
+     "sha256": "f9bb95b14e337e7f2e58d1bcbe37a249401cb31fbe5bb81a958ce915d99dc6d0"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1221_2_今日の催し",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1221_2_今日の催し.jpg",
+     "sha256": "a1b11c436b9c92fcc9f8cb9611575b01421c91b8bb96fbd042f470438de1803a"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1222_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1222_1_お知らせ.jpg",
+     "sha256": "d99c392bc14c6c16b0ea3945870f606bb2685cdd71a2d26c45a155ba1a4d43b3"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1222_2_今日の催し",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1222_2_今日の催し.jpg",
+     "sha256": "44af56b1737c0ca151a1335e946bc721ccfad0085f2bb82a11c87ad49a7c0133"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-22_児童館めぐり_赤塚",
+   "story": null,
+   "type": "jidoukan",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_01.jpg",
+     "sha256": "b31ecba7470ae56a3c4f805c655fa3f09d764c2744ee13826ddffb795ba35ea2"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_02.jpg",
+     "sha256": "f8edb0fa0ac4fad21cedaa77f84cf7f33644f3a3da03d7a19af6b70aadeed79f"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_03.jpg",
+     "sha256": "507f40cea422181c0bbc47528b237a54bba4ef9f0472d1eade56e747988f8c57"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_04.jpg",
+     "sha256": "3dcf285ea35424343969e4ef85b08c497dfb3cb778019d6fa69710f45edd2e0b"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_05.jpg",
+     "sha256": "9e483a355b31a0291f34aaacc3b2094b08541b40f633c1290bd3163bac5c9dd4"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_06.jpg",
+     "sha256": "e7a8e01e0946c9de20443c1045862988f51947de15d4259318b6355d044c9673"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_07.jpg",
+     "sha256": "3dc9527e949af579dab115aed5a07ea4657f5620e0c32631993ffe85f0aa791f"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_08.jpg",
+     "sha256": "4f1cced518754108ce6a441dd1040589e2d815a889ef5b53a997eb7781410531"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_09.jpg",
+     "sha256": "fc04093f5292fcdde65fc852af35a8525ac47028101c5e8cf462fdfb87f8ec54"
+    },
+    {
+     "path": "2026-12-22_児童館めぐり_赤塚/jpg/slide_10.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "0歳から親子で遊べる板橋区の児童館。今回は「CAP'S赤塚児童館」です\n\n・CAP'S（キャップス）は板橋区の児童館の呼び名。赤塚は赤塚支所の1階、赤02系バス「赤塚庁舎」から徒歩1分\n・平日9〜17時。土日祝も施設開放日として開いています（年末年始12/29〜1/3はお休み）\n・平日の正午〜午後1時は、すくすくサロンでお昼ごはんが食べられます\n・赤ちゃんの駅（授乳・おむつ替え）あり。妊娠中の立ち寄りや、2、3か月児の親子の会も\n\n【知っておくと助かる】\n・お昼ごはんは食べられる？\n・授乳・おむつ替えは？\n・台風や大雪の日は？\n・自転車で行ける？\n・ちょっとした悩みを聞いてほしい\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館（CAP'S）を1館ずつ、開館時間・休館日・行き方などをまとめて紹介しています\n\n出典：板橋区公式サイト（12月21日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区児童館 #赤塚 #下赤塚 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/10枚目。表紙：CAP'S赤塚児童館に行ってみよう（0歳から18歳未満が対象・平日はお昼も食べられる・赤ちゃんの駅あり）",
+    "板橋区の子育て情報 2/10枚目。児童館めぐり：CAP'S赤塚児童館",
+    "板橋区の子育て情報 3/10枚目。児童館めぐり：お休みの日と電話番号",
+    "板橋区の子育て情報 4/10枚目。CAP'S赤塚でできること：年齢別のプログラム",
+    "板橋区の子育て情報 5/10枚目。CAP'S赤塚でできること：プログラムの日程の調べ方",
+    "板橋区の子育て情報 6/10枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 7/10枚目。知っておくと助かる：困ったときに知っておきたい",
+    "板橋区の子育て情報 8/10枚目。妊娠中・生まれたばかりのときも：小さいうちから使えます",
+    "板橋区の子育て情報 9/10枚目。妊娠中・生まれたばかりのときも：パパ向けの会と問い合わせ先",
+    "板橋区の子育て情報 10/10枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-01",
+     "title": "CAP'S赤塚児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3938-8821",
+      "6-38-1"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-detail-01",
+     "title": "CAP'S赤塚児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006947.html"
+     ],
+     "need": [
+      "02",
+      "0歳",
+      "12月",
+      "15分",
+      "18歳",
+      "1分",
+      "1時",
+      "1月",
+      "1歳",
+      "1階",
+      "29日",
+      "2歳",
+      "3か月",
+      "3日",
+      "5時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-caps-howto",
+     "title": "CAP'S（児童館）の情報の見つけ方",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html"
+     ],
+     "need": [
+      "0歳",
+      "26",
+      "28年",
+      "3か月"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-caps-churin",
+     "title": "CAP'S（児童館）の駐輪スペース",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html"
+     ],
+     "need": [],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006947.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "am",
+   "time": "07:30",
+   "slot_name": "朝7時半のフィード",
+   "folder": "2026-12-22_朝_おでかけ情報_子育て応援アプリ",
+   "story": null,
+   "type": "facility",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_01.jpg",
+     "sha256": "cc18257d99b31b274c5d69ea8294fa161d0e0c69ce562e9a11bf63e78756e370"
+    },
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_02.jpg",
+     "sha256": "9c8d58ba097e7721efbf31f4a7fd22c1e579b1067cdce961622644dd026ab9f7"
+    },
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_03.jpg",
+     "sha256": "8fd978c77217ccbaaa002a0cfedde8baa80565c141eee3de295f9fe69caef424"
+    },
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_04.jpg",
+     "sha256": "a9560bff0c4e475d9ed2d37b4e410341cc7bebda07904d79c5be5d89468ac743"
+    },
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_05.jpg",
+     "sha256": "986803ef06d600f594643ac64dcb6842b2cfe8d2e528d8bf8f96ec7428677991"
+    },
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_06.jpg",
+     "sha256": "71768c93d786e411c3a263b6075b33d4ad45d27cf691cf4ca97a22f10b41cb19"
+    },
+    {
+     "path": "2026-12-22_朝_おでかけ情報_子育て応援アプリ/jpg/slide_07.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "板橋区の子育て情報・イベントの予約・児童館の職員へのオンライン相談が、無料のアプリでできます\n\n・アプリの名前は「母子モ」。App Store か Google Play で検索して、住んでいる地域の郵便番号を入れると使えます\n・イベントの検索・予約、施設や公園の場所、成長日記、職員のオススメえほんなど\n・使うのは無料（通信料は自分で負担）\n・問い合わせ：子育て支援課 子育てサービス係（03-3579-2475）\n\n【知っておくと助かる】\n・児童館の職員に相談したい\n・利用規約は？\n・わからないときは\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区で子連れのおでかけに役立つ施設（赤ちゃんの駅・授乳室・おむつ替え）を紹介しています\n\n出典：板橋区公式サイト（12月21日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #子育てアプリ #母子モ #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/7枚目。表紙：区の子育て情報がスマホひとつでわかるアプリ（無料で使える・イベントの検索・予約も・児童館の職員に相談も）",
+    "板橋区の子育て情報 2/7枚目。いたばし子育て応援アプリ：アプリでできること",
+    "板橋区の子育て情報 3/7枚目。いたばし子育て応援アプリ：絵本の紹介や予防接種の管理も",
+    "板橋区の子育て情報 4/7枚目。はじめかた：ダウンロードして郵便番号を入れる",
+    "板橋区の子育て情報 5/7枚目。はじめかた：使えるスマホとかかるお金",
+    "板橋区の子育て情報 6/7枚目。使う前に知っておきたい",
+    "板橋区の子育て情報 7/7枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "info-kosodate-app",
+     "title": "いたばし子育て応援アプリ（母子モ）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/oyakudachi/1004610.html"
+     ],
+     "need": [
+      "03-3579-2475",
+      "15"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/oyakudachi/1004610.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1223_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1223_1_お知らせ.jpg",
+     "sha256": "e16a662ed4fd091f0bacb4518dcfa58e3a995a501115d4565482e4f28655a2be"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1223_2_質問箱",
+   "type": "story",
+   "manual": true,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1223_2_質問箱.jpg",
+     "sha256": "cc70745785f6226159deb953fe11853147eb3bd856e7805cc939d1ca06839c97"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-23_制度解説_子ども医療費助成",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_01.jpg",
+     "sha256": "8865cfc3c9044017541f5415c40d23d484fcbafbf203a8215735750950220c6e"
+    },
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_02.jpg",
+     "sha256": "ddad0552217ad0e8b71a4488e035dc67024390fb7536389360a1ad50287b95b1"
+    },
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_03.jpg",
+     "sha256": "71cccb40fbd775d4f2f080703857e053a5089322f844edbcfa7c5c00c131e339"
+    },
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_04.jpg",
+     "sha256": "b542e0f24a1f82e12bb8b8c506e112af9b63835734b88692e398e378a6597cd2"
+    },
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_05.jpg",
+     "sha256": "eda32a58a468c3cbf62866275ab501b8d63cc457fdda8bf0963abc1e88f81956"
+    },
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_06.jpg",
+     "sha256": "331d06bb5281182eb1fa31209dff99aa30729c8277e81c6ab067e817ded4fe8e"
+    },
+    {
+     "path": "2026-12-23_制度解説_子ども医療費助成/jpg/slide_07.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "板橋区は子どもの医療費の自己負担分を区が助成。きほんをQ&Aで（前編）\n\n・医療証＝子どもの医療費の自己負担分を区が助成する証。都内の医療機関で、保険資格のわかるものと一緒に見せます\n・生まれてから18歳になった年度の3月31日まで。所得制限はありません\n・生まれた・引っ越してきたときの申請と、届け出が必要なときは、後編（12月24日朝）で\n・問い合わせ：子育て支援課 子どもの手当医療係（03-3579-2477）\n\n【こんなときどうする？】\n・医療証を忘れた・都外で受診した\n・園や学校でケガをした\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月18日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #子ども医療費助成 #医療証 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/7枚目。表紙：子どもの医療費自己負担分を区が助成（生まれてから高校生年代まで・所得制限なし・都内の医療機関で使える）",
+    "板橋区の子育て情報 2/7枚目。子ども医療費助成",
+    "板橋区の子育て情報 3/7枚目。もっとわかるQ&A",
+    "板橋区の子育て情報 4/7枚目。子ども医療費助成のきほん：医療証の種類と使い方",
+    "板橋区の子育て情報 5/7枚目。子ども医療費助成のきほん：医療証で助成されないもの",
+    "板橋区の子育て情報 6/7枚目。こんなときどうする？：知っておくとあわてない",
+    "板橋区の子育て情報 7/7枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-kodomo-iryohi",
+     "title": "子ども医療費助成",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html"
+     ],
+     "need": [
+      "0120-95-0178",
+      "03-3579-2477",
+      "0歳",
+      "10月",
+      "14日",
+      "173-8501",
+      "18歳",
+      "1日",
+      "1階",
+      "2-66-1",
+      "25日",
+      "2日",
+      "30分",
+      "31日",
+      "3月",
+      "5年",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1224_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1224_1_お知らせ.jpg",
+     "sha256": "400d19989d960467deb15e1a647fba0cb80c1834a7310e51649f7e25475983d6"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1224_2_今日の相談",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1224_2_今日の相談.jpg",
+     "sha256": "6e14b62f7b36bfd65830b22b9948c5a160f9f213672458f987c15a4aada94715"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-24_おでかけ情報_赤ちゃんの駅",
+   "story": null,
+   "type": "facility",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_01.jpg",
+     "sha256": "7a7632f99a17663162452191a70579fd723904db5b6a1c9fe6b3c59279e73dc7"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_02.jpg",
+     "sha256": "92f39f8594d3c9a47f7f7e64dc53b6aa273c6e4b95aed23f08151c6aac6aec1d"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_03.jpg",
+     "sha256": "c096f2e82b1d04fd17b2dfe7e3554402538f64fa65b157b8fe694ffb6260c2bb"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_04.jpg",
+     "sha256": "6aab1c39fb98e7d0f9611d84fb4c3e1ced08d51a09935cc7ae966ddfef8480a9"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_05.jpg",
+     "sha256": "cb1a595ca017e068163a4165d1e1c1ddf18b454769a56ef32025269a2ff06997"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_06.jpg",
+     "sha256": "c9b66a2a5ef1f0ab7ac2542805846f3d8e890f6a0ca562bab69c23bbcbcc88f1"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_07.jpg",
+     "sha256": "23df95e0dbd77b1b06e9fe0501ddd78ab0ab292dfe25258922cae32e560cb10b"
+    },
+    {
+     "path": "2026-12-24_おでかけ情報_赤ちゃんの駅/jpg/slide_08.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "【板橋区】赤ちゃん連れのおでかけに。授乳やおむつ替えで立ち寄れる場所をまとめました\n\n・赤ちゃんの駅＝外出中にオムツ替えや授乳で立ち寄れるよう、区が指定した施設。区内192か所。0歳から概ね3歳児まで連れの保護者が使えます\n・近くの駅は、区の「赤ちゃんの駅実施施設一覧」か「どこナビいたばし」で。ミルク用のお湯は窓口で声をかけて\n・イオン2店舗の赤ちゃんの駅では、火・木に子育て出張相談も（12月29日・31日、1月5日・7日はお休み）\n・問い合わせ：赤ちゃんの駅は子育て支援課 子育てサービス係（03-3579-2475）、イオンの相談は保育サービス課 入園相談係（03-3579-2452）\n\n【知っておくと助かる】\n・近くの赤ちゃんの駅を探したい\n・どこが赤ちゃんの駅かわからない\n・ミルク用のお湯がほしい\n・区役所の赤ちゃんの駅では\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区で子連れのおでかけに役立つ施設（赤ちゃんの駅・授乳室・おむつ替え）を紹介しています\n\n出典：板橋区公式サイト（12月18日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #赤ちゃんの駅 #子連れおでかけ #イオン",
+   "alts": [
+    "板橋区の子育て情報 1/8枚目。表紙：おむつ替えに赤ちゃんの駅を使おう（区内192か所・ミルク用のお湯も・イオンで子育て相談）",
+    "板橋区の子育て情報 2/8枚目。おでかけ情報：赤ちゃんの駅",
+    "板橋区の子育て情報 3/8枚目。おでかけ情報：わからないときの問い合わせ先",
+    "板橋区の子育て情報 4/8枚目。赤ちゃんの駅をもっと便利に",
+    "板橋区の子育て情報 5/8枚目。区役所では紙おむつも",
+    "板橋区の子育て情報 6/8枚目。おでかけ情報：イオンで子育て出張相談",
+    "板橋区の子育て情報 7/8枚目。おでかけ情報：年末年始のお休みと問い合わせ先",
+    "板橋区の子育て情報 8/8枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "facility-akachan-eki",
+     "title": "赤ちゃんの駅",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/shisetsu/akachan/1004704.html"
+     ],
+     "need": [
+      "03-3579-2475",
+      "0歳",
+      "15日",
+      "192か所",
+      "1人",
+      "1階",
+      "22番",
+      "3歳",
+      "3階",
+      "7月",
+      "8年",
+      "9月"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "news-akachan-omutsu",
+     "title": "区役所本庁舎の赤ちゃんの駅で紙おむつを配布",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/shisetsu/akachan/1004704.html"
+     ],
+     "need": [
+      "1人",
+      "1階",
+      "22番",
+      "3階"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/shisetsu/akachan/1004704.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "am",
+   "time": "07:30",
+   "slot_name": "朝7時半のフィード",
+   "folder": "2026-12-24_朝_制度解説_子ども医療費助成_後編",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_01.jpg",
+     "sha256": "ea321551255b100716d0fa6e41132e0346cde79048d17ce19b3294ad2329dc88"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_02.jpg",
+     "sha256": "ccdfb7e72cae9e915494d7405e0178a2ea93e8dcc27185cd321c9b54a65202a2"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_03.jpg",
+     "sha256": "10c9ca1d8f7a8850018efde7a7c1ae926ce339ff71a306bedf9626ffd77d8e50"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_04.jpg",
+     "sha256": "5ea96ff126be846d81698a708123ede8dfdb478c74efa7f28d6ec33abae423be"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_05.jpg",
+     "sha256": "3b677f5af641213d4e8c4170880f852b37ef5c841c0c094638259b7db00c7f66"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_06.jpg",
+     "sha256": "a2035c3143d7f9309884f5ff8c7cd9caa8b7d6e0ae8138f3d53692c9387c4ec8"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_07.jpg",
+     "sha256": "e5d82cf6c4bd4bdf3625a81c5d63d083d6efea83488aaf6f196e6b4b24db34d4"
+    },
+    {
+     "path": "2026-12-24_朝_制度解説_子ども医療費助成_後編/jpg/slide_08.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "板橋区で赤ちゃんが生まれた・引っ越してきたら、子どもの医療証は14日以内に申請を（子ども医療費助成 後編）\n\n・14日以内に申請すると、生まれた日・引っ越してきた日にさかのぼって使えます\n・申請は区役所 北館1階6番窓口・赤塚支所、郵送、マイナポータルで。6番窓口ならその場で医療証がもらえます\n・健康保険が変わった・区内で引っ越した・なくしたときは、届け出や再発行の申請を\n・問い合わせ：子育て支援課 子どもの手当医療係（03-3579-2477）\n\n【こんなときどうする？】\n・交通事故などでケガをした\n・マイナポータルの操作がわからない\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月18日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #子ども医療費助成 #医療証 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/8枚目。表紙：医療証は14日以内に申請しよう（生まれた日にさかのぼって使える・6番窓口ならその場で・郵送・電子申請も）",
+    "板橋区の子育て情報 2/8枚目。生まれた・引っ越してきたら：14日以内に申請しよう",
+    "板橋区の子育て情報 3/8枚目。生まれた・引っ越してきたら：持ち物と申請する人",
+    "板橋区の子育て情報 4/8枚目。生まれた・引っ越してきたら：医療証が届くまで",
+    "板橋区の子育て情報 5/8枚目。こんなときは届け出を：変わったときは届け出が必要",
+    "板橋区の子育て情報 6/8枚目。こんなときは届け出を：区の外への引っ越しとなくしたとき",
+    "板橋区の子育て情報 7/8枚目。こんなときどうする？：知っておくとあわてない",
+    "板橋区の子育て情報 8/8枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-kodomo-iryohi",
+     "title": "子ども医療費助成",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html"
+     ],
+     "need": [
+      "0120-95-0178",
+      "03-3579-2477",
+      "0歳",
+      "10月",
+      "14日",
+      "173-8501",
+      "18歳",
+      "1日",
+      "1階",
+      "2-66-1",
+      "25日",
+      "2日",
+      "30分",
+      "31日",
+      "3月",
+      "5年",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1225_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1225_1_お知らせ.jpg",
+     "sha256": "fb191675694ce0e9b66efcffd08bfb99ff938ad58084a2fd0a0ce791829f2459"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1225_2_締め切り",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1225_2_締め切り.jpg",
+     "sha256": "558faf314982eeaf74e6d398e3fab0c97601a86e464ef04ed28822baa864c328"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-25_今週の催し",
+   "story": null,
+   "type": "event",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_01.jpg",
+     "sha256": "26f8329503683bacbb5e6b5de76918da92bdc70911de447f92599ecf0f2305e7"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_02.jpg",
+     "sha256": "293d7ea686c5a7cfa0c5434a0efa94d55095fa070f988c6abb00bf64001cef10"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_03.jpg",
+     "sha256": "b00827e3599fa23aa58e9749c04cc60f8da0f4c0987ab9794cd6b93bb8221a73"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_04.jpg",
+     "sha256": "dff2e13762f29248e330cd20711cfcc3c60a71b746d083a06f57a99464bdc6ab"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_05.jpg",
+     "sha256": "9da95bb97c06ee36068ef2413a2f236d269446c8fcd77cc5af1222fefaf017f0"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_06.jpg",
+     "sha256": "d174eaaa0896487d74744735aa6e0485e683977d4873e80c23364addaba32042"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_07.jpg",
+     "sha256": "d91cc7f74d10316f186b16cb23512d79a3bdf7b00caba32d96d29f9b78bd2b7b"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_08.jpg",
+     "sha256": "81b3dd5fbb8b76965eced1ea5990d4b23c998e26709fe7d11cf6352a55c4ffe7"
+    },
+    {
+     "path": "2026-12-25_今週の催し/jpg/slide_09.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "板橋区の図書館・児童館の年末の催しと、お休みの日をまとめました\n\n・12/26（土）14時 しみずでかげえ（影絵劇）／清水図書館。中学生以下・費用なし・予約制（清水図書館 03-3965-9701）\n・12/26（土）14時 映画会「にじいろのさかな」／氷川図書館。予約なし・先着順（氷川図書館 03-3961-9981）\n・12/28（月）10時〜 お正月飾り作り／CAP'S南前野児童館（CAP'S＝板橋区の児童館の呼び名）。0〜5歳の親子と、0歳の回あり（南前野児童館 03-3967-3870）\n・CAP'S赤塚・南前野は12月29日〜1月3日がお休み\n・児童館の1月の予定は、毎月25日に区のページ「CAP'S（児童館）毎月のおしらせ」に出ます\n・イオンの子育て出張相談は12月29日・31日、1月5日・7日がお休み\n\n【知っておくと助かる】\n・影絵劇の申し込みは？\n・子どもだけで見られる？\n・お金はかかる？\n・映画会は予約がいる？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館・図書館などで、子どもと参加できる催し・イベントを毎週まとめています\n\n出典：板橋区公式サイト（12月18日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区イベント #図書館 #年末年始 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/9枚目。表紙：今週の催しとお休み情報（12/26 図書館で影絵劇・映画会・12/28 児童館でお正月飾り・年末年始のお休み）",
+    "板橋区の子育て情報 2/9枚目。今週のおでかけ",
+    "板橋区の子育て情報 3/9枚目。12/28は児童館でお正月飾り",
+    "板橋区の子育て情報 4/9枚目。行く前にここをチェック",
+    "板橋区の子育て情報 5/9枚目。映画会に行く前に",
+    "板橋区の子育て情報 6/9枚目。12/28の会場：CAP'S南前野児童館",
+    "板橋区の子育て情報 7/9枚目。12/28の会場：南前野の開いている時間",
+    "板橋区の子育て情報 8/9枚目。年末年始のお休み：お休みの日をチェック",
+    "板橋区の子育て情報 9/9枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "jidoukan-detail-01",
+     "title": "CAP'S赤塚児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006947.html"
+     ],
+     "need": [
+      "02",
+      "0歳",
+      "12月",
+      "15分",
+      "18歳",
+      "1分",
+      "1時",
+      "1月",
+      "1歳",
+      "1階",
+      "29日",
+      "2歳",
+      "3か月",
+      "3日",
+      "5時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    },
+    {
+     "id": "jidoukan-minamimaeno",
+     "title": "CAP'S南前野児童館の基本情報",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006969.html"
+     ],
+     "need": [
+      "03-3967-3870",
+      "12月",
+      "15分",
+      "1月",
+      "1階",
+      "23番",
+      "29日",
+      "3日",
+      "3階",
+      "53",
+      "5分",
+      "5時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-caps-monthly",
+     "title": "CAP'S（児童館）毎月のおしらせ（26館の一覧）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1047271.html"
+     ],
+     "need": [
+      "25日",
+      "26"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006947.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006969.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1047271.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1226_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1226_1_お知らせ.jpg",
+     "sha256": "9fcb8ea721b72adbc90697a7a009d5ba56de7741bbf2843104d8f885b9d2da2a"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1226_2_今日の催し",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1226_2_今日の催し.jpg",
+     "sha256": "bf9bb199484f33d0d20b710160ce35af33b84bce305d64f8deb03fead4b05d7a"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-26_保存版まとめ_児童館リスト",
+   "story": null,
+   "type": "matome",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_01.jpg",
+     "sha256": "9c657ed8e1c0eb9939d8ec45843e04484cf3ab6b6468793db7a363df93e5fc8b"
+    },
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_02.jpg",
+     "sha256": "9c47e325161e401f1203a78df52d9fd636e2d7ff1ac5562822fcbe5f2c2d9a0f"
+    },
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_03.jpg",
+     "sha256": "f8cc7f5476a5893023f75cbc3b32e4ce09c3e7f56d1dc85d80a74b22e5a04690"
+    },
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_04.jpg",
+     "sha256": "3ad20d8fc9edac4d8abda314964d8c46452f24b83183c448008cbd83304f7515"
+    },
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_05.jpg",
+     "sha256": "581e3783b7a8d38a9188756108a44ab5ffc2984db024af617f219070ba4441f0"
+    },
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_06.jpg",
+     "sha256": "b8fd3bdb33fe186a5208ad402b11d33bf3192595ed9a45cb14a14be74a00be19"
+    },
+    {
+     "path": "2026-12-26_保存版まとめ_児童館リスト/jpg/slide_07.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "板橋区の児童館（CAP'S）全26館の住所と電話番号を、保存版でまとめました\n\n・CAP'S（キャップス）＝板橋区の児童館の呼び名。区内に26館あります\n・全館に、赤ちゃん連れで過ごせる「すくすくサロン」（乳幼児と保護者のための部屋）があります\n・0歳から、年齢に合わせた親子の遊びのプログラムも（平日のみ。日程は各館の「毎月のおしらせ」で）\n・五十音順に26館の住所と電話番号をまとめました。わからないことは、直接各館へ\n\n【知っておくと助かる】\n・CAP'S（キャップス）ってなに？\n・赤ちゃん連れでゆっくりできる？\n・0歳から参加できる？\n・生後2〜3か月の子がいる\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て情報を、保存して見返せるようにまとめています\n\n出典：板橋区公式サイト（12月18日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区ママ #児童館 #板橋区児童館 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/7枚目。表紙：板橋区の児童館全26館リスト（全26館の住所・電話番号つき・五十音順）",
+    "板橋区の子育て情報 2/7枚目。板橋区の児童館 1/4",
+    "板橋区の子育て情報 3/7枚目。板橋区の児童館 2/4",
+    "板橋区の子育て情報 4/7枚目。板橋区の児童館 3/4",
+    "板橋区の子育て情報 5/7枚目。板橋区の児童館 4/4",
+    "板橋区の子育て情報 6/7枚目。はじめてのCAP'S（児童館）",
+    "板橋区の子育て情報 7/7枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-01",
+     "title": "CAP'S赤塚児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3938-8821",
+      "6-38-1"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-02",
+     "title": "CAP'Sあずさわ児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3966-2825",
+      "3-9-2-103"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-03",
+     "title": "CAP'S大山東児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3579-6767",
+      "8-7"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-04",
+     "title": "CAP'S上板橋児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3933-6970",
+      "2-3-8"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-05",
+     "title": "CAP'S紅梅児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3934-6477",
+      "6-2-10"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-06",
+     "title": "CAP'Sさかうえ児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3965-9733",
+      "1-20-17"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-07",
+     "title": "CAP'S清水児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3963-3313",
+      "72-7"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-08",
+     "title": "CAP'S志村児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3969-5881",
+      "2-16-11"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-09",
+     "title": "CAP'S志村橋児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3966-6849",
+      "3-6-3"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-10",
+     "title": "CAP'Sしらさぎ児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3979-3895",
+      "5-19-41"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-11",
+     "title": "CAP'S新河岸児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3937-8337",
+      "1-3-2-101"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-12",
+     "title": "CAP'S高島平児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3979-3894",
+      "3-12-28"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-13",
+     "title": "CAP'S東新児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3972-8020",
+      "2-43-5"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-14",
+     "title": "CAP'Sなります児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3939-6502",
+      "3-34-21"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-15",
+     "title": "CAP'S西徳児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3936-2409",
+      "4-4-37"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-16",
+     "title": "CAP'S蓮根児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3968-0688",
+      "2-6-15"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-17",
+     "title": "CAP'S蓮根第二児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3969-5582",
+      "3-15-1-104"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-18",
+     "title": "CAP'Sはすのみ児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3934-5980",
+      "1-50-2"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-19",
+     "title": "CAP'S氷川児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3961-5723",
+      "24-2"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-20",
+     "title": "CAP'S富士見台児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3965-8524",
+      "1-8-1"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-21",
+     "title": "CAP'S緑が丘児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3934-4176",
+      "3-27-2"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-22",
+     "title": "CAP'S南板橋児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3963-4518",
+      "1-39-1"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-23",
+     "title": "CAP'S南前野児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3967-3870",
+      "2-23-1"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-24",
+     "title": "CAP'S向原児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3974-6736",
+      "1-18-5"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-25",
+     "title": "CAP'S弥生児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3956-8311",
+      "16-2"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-26",
+     "title": "CAP'Sゆりの木児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3977-2651",
+      "3-32-11-209"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-caps-howto",
+     "title": "CAP'S（児童館）の情報の見つけ方",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html"
+     ],
+     "need": [
+      "0歳",
+      "26",
+      "28年",
+      "3か月"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "evening",
+   "time": "18:00",
+   "slot_name": "夕方",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1227_1_お知らせ",
+   "type": "story",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1227_1_お知らせ.jpg",
+     "sha256": "996547ab2fddf74887211755655d5d2710ef4d820960c9ac24cec8b8680a58f3"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "morning",
+   "time": "08:00",
+   "slot_name": "朝",
+   "folder": "2026-12-21〜27_ストーリーズ",
+   "story": "story_1227_2_質問箱",
+   "type": "story",
+   "manual": true,
+   "images": [
+    {
+     "path": "2026-12-21〜27_ストーリーズ/jpg/story_1227_2_質問箱.jpg",
+     "sha256": "402f43432410c54beed88f1c933323f0f48a91bdc80ffd163a9303bc5389ae6d"
+    }
+   ],
+   "caption": "",
+   "alts": [],
+   "checks": [
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261221-birthday",
+     "title": "【CAP'S赤塚児童館】12月生まれのバースデータイム",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "1歳",
+      "2歳",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月21日",
+       "12月21日",
+       "21日（月曜日）",
+       "21日(月曜日)",
+       "令和8年12月21日"
+      ]
+     ]
+    },
+    {
+     "id": "event-akatsuka-20261222-oshogatsu",
+     "title": "【CAP'S赤塚児童館】子育て応援教室「お正月飾りづくり」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html"
+     ],
+     "need": [
+      "10時",
+      "11時",
+      "30分"
+     ],
+     "dates": [
+      [
+       "2026年12月22日",
+       "12月22日",
+       "22日（火曜日）",
+       "22日(火曜日)",
+       "令和8年12月22日"
+      ]
+     ]
+    },
+    {
+     "id": "info-aeon-soudan",
+     "title": "子育て出張相談（イオン）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10日",
+      "10時",
+      "12日",
+      "12月",
+      "14日",
+      "15日",
+      "17日",
+      "19日",
+      "1分",
+      "1日",
+      "1月",
+      "2-6-1",
+      "21日",
+      "22日",
+      "24日",
+      "26日",
+      "28日",
+      "29日",
+      "2時",
+      "31日",
+      "3日",
+      "3階",
+      "4-21-22",
+      "4時",
+      "5日",
+      "7日",
+      "8日",
+      "9分"
+     ],
+     "dates": []
+    },
+    {
+     "id": "event-1066807",
+     "title": "【清水図書館】しみずでかげえ",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html"
+     ],
+     "need": [
+      "11月",
+      "12月",
+      "2026年",
+      "22日",
+      "26日",
+      "2時",
+      "3965-9701",
+      "3年",
+      "3時",
+      "70人",
+      "9時"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ],
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-eigakai-20261226-hikawa",
+     "title": "【氷川図書館】映画会（子ども向け）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html"
+     ],
+     "need": [
+      "2時",
+      "30分",
+      "3961-9981"
+     ],
+     "dates": [
+      [
+       "2026年12月26日",
+       "12月26日",
+       "26日（土曜日）",
+       "26日(土曜日)",
+       "令和8年12月26日"
+      ]
+     ]
+    },
+    {
+     "id": "event-minamimaeno-20261228-oshogatsu",
+     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
+     ],
+     "need": [
+      "0歳",
+      "10時",
+      "11時",
+      "15分",
+      "30分",
+      "45分",
+      "5歳"
+     ],
+     "dates": [
+      [
+       "2026年12月28日",
+       "12月28日",
+       "28日（月曜日）",
+       "28日(月曜日)",
+       "令和8年12月28日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/akatsuka/1004488.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/etc/1066807.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/1000930/eigakai/1066899/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2026-12-27_保存版まとめ_子育てのお金",
+   "story": null,
+   "type": "matome",
+   "manual": false,
+   "images": [
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_01.jpg",
+     "sha256": "a95022aefa55c05771bb21d61f4a788c3d590324358988f2dcf497e790fb6add"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_02.jpg",
+     "sha256": "4d1cf69d9db9fce89afcb8808f4dd3fa82e0165c410c917ed20b336bd3f140bc"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_03.jpg",
+     "sha256": "efdac2755981873c5ea5afb5d1150358f65d10d65bfaa2caab64a760488e1834"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_04.jpg",
+     "sha256": "838049eb92d9a28f24c40452d6a08c159044447ac9f15782afe8c5e4c8144341"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_05.jpg",
+     "sha256": "8a4e5ca4974ae8b875cb4dd01a9f08093170510d3d13d21f8fb284447becf152"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_06.jpg",
+     "sha256": "54f8e275ba0d502a34922c3ed75c9b56fa38099b29e2470668a272ee31f68aea"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_07.jpg",
+     "sha256": "eae2911b11f83d43d1fcdf5b8747d47aa2d44e30238dd51ac653dbd7cfb3ff5e"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_08.jpg",
+     "sha256": "74243dc027697d31da0dc613f437bfa7e07a0b94d46d367642a145cf17de86f2"
+    },
+    {
+     "path": "2026-12-27_保存版まとめ_子育てのお金/jpg/slide_09.jpg",
+     "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
+    }
+   ],
+   "caption": "【板橋区】申請しないと受け取れない子育てのお金を、保存版でまとめました\n\n・児童手当：0歳〜高校生年代。生まれた・引っ越してきたら15日以内に申請\n・子ども医療費助成：病院などの窓口で払う分（保険診療の自己負担分）を区が助成。医療証は原則14日以内に申請\n・認証保育所・認可外保育施設の保育料の助成：最終締め切りは3月8日\n・里帰り出産等による妊婦健康診査等助成金：確定申告に使う方は1月8日まで\n・問い合わせ：子どもの手当医療係 03-3579-2477／民間保育第二係 03-3579-2494／母子保健係 03-3579-2313\n\n【損しないために】\n・生まれた・引っ越してきたら\n・平日に区役所へ行けない\n・児童手当はいつ入る？\n・上の子が大学生。第3子になる？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て情報を、保存して見返せるようにまとめています\n\n出典：板橋区公式サイト（12月18日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区ママ #児童手当 #子育て支援 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/9枚目。表紙：申請が必要な子育てのお金まとめ（手当・助成を5つ・損しないポイント・問い合わせ先つき）",
+    "板橋区の子育て情報 2/9枚目。申請が必要なお金",
+    "板橋区の子育て情報 3/9枚目。里帰り出産の健診費用の助成",
+    "板橋区の子育て情報 4/9枚目。問い合わせ先",
+    "板橋区の子育て情報 5/9枚目。わかりにくい言葉：区の書類によく出る言葉の意味",
+    "板橋区の子育て情報 6/9枚目。わかりにくい言葉：保育料の助成で出てくる言葉",
+    "板橋区の子育て情報 7/9枚目。損しないために：申請で損しないポイント",
+    "板橋区の子育て情報 8/9枚目。損しないために：児童手当の振り込みと第3子",
+    "板橋区の子育て情報 9/9枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-jidou-teate",
+     "title": "児童手当",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html"
+     ],
+     "need": [
+      "03-3579-2477",
+      "0歳",
+      "10",
+      "10,000円",
+      "12月",
+      "15,000円",
+      "15日",
+      "18歳",
+      "1人",
+      "1階",
+      "22歳",
+      "2か月",
+      "2人",
+      "2日",
+      "30,000円",
+      "30分",
+      "31日",
+      "3子",
+      "3月",
+      "3歳",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "seido-kodomo-iryohi",
+     "title": "子ども医療費助成",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html"
+     ],
+     "need": [
+      "0120-95-0178",
+      "03-3579-2477",
+      "0歳",
+      "10月",
+      "14日",
+      "173-8501",
+      "18歳",
+      "1日",
+      "1階",
+      "2-66-1",
+      "25日",
+      "2日",
+      "30分",
+      "31日",
+      "3月",
+      "5年",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "deadline-ninsho-hoikuryo-r8",
+     "title": "認証保育所等保育料負担軽減助成制度（令和8年度）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056859.html"
+     ],
+     "need": [
+      "03-3579-2494",
+      "10",
+      "10月",
+      "120時間",
+      "12月",
+      "2歳",
+      "34,300円",
+      "36,700円",
+      "3月",
+      "40,300円",
+      "45,700円",
+      "4月",
+      "5月",
+      "5歳",
+      "77,000円",
+      "80,000円",
+      "8年",
+      "8日",
+      "9年",
+      "9月"
+     ],
+     "dates": [
+      [
+       "2026年6月1日",
+       "6月1日",
+       "1日（月曜日）",
+       "1日(月曜日)",
+       "令和8年6月1日"
+      ],
+      [
+       "2026年9月7日",
+       "9月7日",
+       "7日（月曜日）",
+       "7日(月曜日)",
+       "令和8年9月7日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ]
+     ]
+    },
+    {
+     "id": "deadline-ninkagai-hoikuryo-r8",
+     "title": "認可外保育施設保育料負担軽減助成制度（令和8年度）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056393.html"
+     ],
+     "need": [
+      "03-3579-2494",
+      "10",
+      "12月",
+      "2歳",
+      "3月",
+      "40,000円",
+      "48時間",
+      "4月",
+      "5月",
+      "5歳",
+      "8年",
+      "8日",
+      "9年",
+      "9月"
+     ],
+     "dates": [
+      [
+       "2026年9月7日",
+       "9月7日",
+       "7日（月曜日）",
+       "7日(月曜日)",
+       "令和8年9月7日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ],
+      [
+       "2027年3月8日",
+       "3月8日",
+       "8日（月曜日）",
+       "8日(月曜日)",
+       "令和9年3月8日"
+      ]
+     ]
+    },
+    {
+     "id": "deadline-satogaeri-kenshin-r8",
+     "title": "里帰り出産等による妊婦健康診査等助成金",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "12月",
+      "14",
+      "1か月",
+      "1年",
+      "1月",
+      "2月",
+      "3か月",
+      "5,460円",
+      "8年",
+      "8日",
+      "9年"
+     ],
+     "dates": [
+      [
+       "2027年1月8日",
+       "1月8日",
+       "8日（金曜日）",
+       "8日(金曜日)",
+       "令和9年1月8日"
+      ]
+     ]
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056859.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/shisetsu/1056393.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-05",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-05_児童館めぐり_あずさわ",
+   "story": null,
+   "type": "jidoukan",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-05_児童館めぐり_あずさわ/jpg/slide_01.jpg",
+     "sha256": "874e6e8cd67998386b4aef9749a7aa22155749ce31e1f1f201c377bb1caf3ccd"
+    },
+    {
+     "path": "2027-01-05_児童館めぐり_あずさわ/jpg/slide_02.jpg",
+     "sha256": "7a1c42fb7c286d29a32e414edb214251d5d52f58debf23ccfb8d9da6b187afdd"
+    },
+    {
+     "path": "2027-01-05_児童館めぐり_あずさわ/jpg/slide_03.jpg",
+     "sha256": "afb2c3999d59a4442db92cb55396e5b12431d02456d850a0fef1720d115e2f6c"
+    },
+    {
+     "path": "2027-01-05_児童館めぐり_あずさわ/jpg/slide_04.jpg",
+     "sha256": "cc32a88d0bb5ac0cf912caa3c3c6a2ead9c3b81a8acc3cc1077650673d60b545"
+    },
+    {
+     "path": "2027-01-05_児童館めぐり_あずさわ/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "0歳から親子で遊べる板橋区の児童館。今回は「CAP'Sあずさわ児童館」です\n\n・住所：板橋区小豆沢3-9-2-103\n・開館：月曜〜金曜 9時〜17時\n・休館日：年末年始（12月29日〜1月3日）\n・電話：03-3966-2825\n\n【知っておくと助かる】\n・お昼ごはんは食べられる？\n・土日もミルクのお湯はある？\n・雪や台風の日は？\n・妊娠中でも行っていい？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館（CAP'S）を1館ずつ、開館時間・休館日・行き方などをまとめて紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区児童館 #小豆沢 #志村坂上 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：CAP'Sあずさわ児童館に行ってみよう（日当たりのよいホール・クラスの曜日つき・平日はお昼も食べられる）",
+    "板橋区の子育て情報 2/5枚目。児童館めぐり：CAP'Sあずさわ児童館",
+    "板橋区の子育て情報 3/5枚目。あずさわのクラス：年齢別クラスの曜日",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-02",
+     "title": "CAP'Sあずさわ児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3966-2825",
+      "3-9-2-103"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-detail-1006948",
+     "title": "CAP'Sあずさわ児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006948.html"
+     ],
+     "need": [
+      "02",
+      "03-3966-2825",
+      "0歳",
+      "10分",
+      "10時",
+      "11時",
+      "12月",
+      "174-0051",
+      "18歳",
+      "1分",
+      "1時",
+      "1月",
+      "1歳",
+      "1階",
+      "2-103",
+      "29日",
+      "2時",
+      "2歳",
+      "30分",
+      "3日",
+      "3時",
+      "40分",
+      "5時",
+      "8年",
+      "9時",
+      "9番"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-caps-howto",
+     "title": "CAP'S（児童館）の情報の見つけ方",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html"
+     ],
+     "need": [
+      "0歳",
+      "26",
+      "28年",
+      "3か月"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006948.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-06",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-06_制度解説_児童手当",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-06_制度解説_児童手当/jpg/slide_01.jpg",
+     "sha256": "734cc17e4275bc6f44b5bf2aaffc15ec3ab7c554aecf38fe9946a65cc56af3f7"
+    },
+    {
+     "path": "2027-01-06_制度解説_児童手当/jpg/slide_02.jpg",
+     "sha256": "0b63518b82feeaf2f892d4612ec2d66e9e130a8308b4bb059c4a5f1955aad0b1"
+    },
+    {
+     "path": "2027-01-06_制度解説_児童手当/jpg/slide_03.jpg",
+     "sha256": "1722edd27eaaef4815345620a8e197b23d7a3a98eae2e604b3c825a1e465cbed"
+    },
+    {
+     "path": "2027-01-06_制度解説_児童手当/jpg/slide_04.jpg",
+     "sha256": "72fcb2df2c427bf55bcf053a22809dc549825533d1e69f9b0a81b39129a34016"
+    },
+    {
+     "path": "2027-01-06_制度解説_児童手当/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】児童手当は0〜3歳未満で月15,000円。支給月の2月を前にきほんを\n\n・誰がもらえるの？　板橋区に住民票があり、0歳から高校生年代までの子を育てている方\n・いくらもらえるの？　子ども1人あたり月10,000〜15,000円第3子以降は30,000円\n・いつもらえるの？　偶数月の15日に、前月までの2か月分\n\n【損しないために】\n・生まれた・引っ越してきた\n・申請しないとどうなる？\n・平日に区役所へ行けない\n・上の子が大学生。第3子になる？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #児童手当 #子育て支援 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：児童手当のきほん（0〜3歳未満は月15,000円・高校生年代までもらえる・損しないポイント）",
+    "板橋区の子育て情報 2/5枚目。児童手当",
+    "板橋区の子育て情報 3/5枚目。児童手当のきほん：年齢ごとの金額（月額）",
+    "板橋区の子育て情報 4/5枚目。損しないために：申請で損しないポイント",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-jidou-teate",
+     "title": "児童手当",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html"
+     ],
+     "need": [
+      "03-3579-2477",
+      "0歳",
+      "10",
+      "10,000円",
+      "12月",
+      "15,000円",
+      "15日",
+      "18歳",
+      "1人",
+      "1階",
+      "22歳",
+      "2か月",
+      "2人",
+      "2日",
+      "30,000円",
+      "30分",
+      "31日",
+      "3子",
+      "3月",
+      "3歳",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-07_公園めぐり_赤塚公園",
+   "story": null,
+   "type": "park",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-07_公園めぐり_赤塚公園/jpg/slide_01.jpg",
+     "sha256": "c6940ab1a90cd06ad8513475009546c10eeb4de86671c264c31e955ec3cea770"
+    },
+    {
+     "path": "2027-01-07_公園めぐり_赤塚公園/jpg/slide_02.jpg",
+     "sha256": "e266846a2522be89aead13762285831458af0f03406e7a5ea2a2fd5562c9e170"
+    },
+    {
+     "path": "2027-01-07_公園めぐり_赤塚公園/jpg/slide_03.jpg",
+     "sha256": "c2fc35b9df324acd00bbeb335b0607ee90cb520ac809728e445c8f4e200f4e84"
+    },
+    {
+     "path": "2027-01-07_公園めぐり_赤塚公園/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】子連れで行く前に知りたいことをまとめた公園めぐり。今回は「都立赤塚公園」です\n\n・場所：板橋区高島平3\n・バス：「赤塚公園」バス停から徒歩1分\n・入園：いつでも入れて、無料\n・駐車場：有料駐車場あり\n\n【知っておくと助かる】\n・授乳やおむつ替えは？\n・トイレは？\n・けがをしたら？\n・バーベキューはできる？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の公園を、トイレ・駐車場・遊具・最寄り駅など子連れで行くときに知りたいことつきで紹介しています\n\n出典：東京都公園協会・板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区公園 #赤塚公園 #高島平 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：都立赤塚公園に行ってみよう（授乳室・多機能トイレあり・入園は無料・バス停から徒歩1分）",
+    "板橋区の子育て情報 2/4枚目。公園めぐり：都立赤塚公園",
+    "板橋区の子育て情報 3/4枚目。子連れで行く前にここをチェック",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "park-akatsuka-toritsu",
+     "title": "都立赤塚公園",
+     "urls": [
+      "https://www.tokyo-park.or.jp/park/akatsuka/index.html",
+      "https://www.tokyo-park.or.jp/park/akatsuka/facility/index.html",
+      "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015630.html"
+     ],
+     "need": [
+      "03-3938-5715",
+      "10日",
+      "12月",
+      "17:30",
+      "1分",
+      "1月",
+      "31日",
+      "3分",
+      "3日",
+      "8:30",
+      "8分"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.tokyo-park.or.jp/park/akatsuka/index.html": [],
+    "https://www.tokyo-park.or.jp/park/akatsuka/facility/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015630.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-12_児童館めぐり_大山東",
+   "story": null,
+   "type": "jidoukan",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-12_児童館めぐり_大山東/jpg/slide_01.jpg",
+     "sha256": "2f3f96db7cde4d241f1f45388b40e17806815c31de3aa9bd1e5a7c490c58862f"
+    },
+    {
+     "path": "2027-01-12_児童館めぐり_大山東/jpg/slide_02.jpg",
+     "sha256": "4c11578ef4f4817afb2fa5282075c17c2006c6eb0a6d10c9f8539ec2b1bd0947"
+    },
+    {
+     "path": "2027-01-12_児童館めぐり_大山東/jpg/slide_03.jpg",
+     "sha256": "1827eb867fb7608951015e6d42ab743d62053c745b32107b98c496b14bc7fa85"
+    },
+    {
+     "path": "2027-01-12_児童館めぐり_大山東/jpg/slide_04.jpg",
+     "sha256": "8e2b2274864cbfa3df55c3dc199cd9e725ebe58060706da26eb2c0296081f82b"
+    },
+    {
+     "path": "2027-01-12_児童館めぐり_大山東/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "0歳から親子で遊べる板橋区の児童館。今回は「CAP'S大山東児童館」です\n\n・住所：板橋区大山東町8-7\n・開館：月曜〜金曜 9時〜17時\n・休館日：年末年始（12月29日〜1月3日）\n・電話：03-3579-6767\n\n【知っておくと助かる】\n・ベビーカーで行ける？\n・お昼ごはんは食べられる？\n・土日もミルクのお湯はある？\n・雪や台風の日は？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館（CAP'S）を1館ずつ、開館時間・休館日・行き方などをまとめて紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区児童館 #大山 #板橋区役所前 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：CAP'S大山東児童館に行ってみよう（大山駅から徒歩5分・ベビーカー置き場あり・電車が見える建物）",
+    "板橋区の子育て情報 2/5枚目。児童館めぐり：CAP'S大山東児童館",
+    "板橋区の子育て情報 3/5枚目。大山東のクラス：年齢別クラスの曜日",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-03",
+     "title": "CAP'S大山東児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3579-6767",
+      "8-7"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-detail-1006949",
+     "title": "CAP'S大山東児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006949.html"
+     ],
+     "need": [
+      "03-3579-6767",
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "15分",
+      "173-0014",
+      "18歳",
+      "1時",
+      "1月",
+      "1歳",
+      "29日",
+      "2時",
+      "2歳",
+      "2階",
+      "30分",
+      "3日",
+      "3階",
+      "45分",
+      "5分",
+      "5時",
+      "8番",
+      "9分",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006949.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-13_制度解説_生まれたらやる手続き",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-13_制度解説_生まれたらやる手続き/jpg/slide_01.jpg",
+     "sha256": "e8eee513072ab6700957a67e2abc8fe14875b868e22012fb979f75bf6d171ebf"
+    },
+    {
+     "path": "2027-01-13_制度解説_生まれたらやる手続き/jpg/slide_02.jpg",
+     "sha256": "b39ff369ac485e6bfb082f851c3c174454a857dcf14b3736716e9dbde1c1754e"
+    },
+    {
+     "path": "2027-01-13_制度解説_生まれたらやる手続き/jpg/slide_03.jpg",
+     "sha256": "9e94c6cb065368d1fa42a05f7de5f5ba9138c14670d5198887cbfde9f63a561b"
+    },
+    {
+     "path": "2027-01-13_制度解説_生まれたらやる手続き/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】赤ちゃんが生まれたら、期限のあるお金の手続きを忘れずに。チェックリストにしました\n\n\n【知っておくと助かる】\n・どこで申請するの？\n・平日に行けない\n・1歳のギフトはいくら？\n・簡易書留を受け取れなかった\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #出産準備 #新生児 #子育て支援",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：赤ちゃんが生まれたら最初の手続き（期限は14日・15日以内・窓口は1か所・1歳でもらえるギフト）",
+    "板橋区の子育て情報 2/4枚目。生まれたらすぐ：お金の手続きチェック",
+    "板橋区の子育て情報 3/4枚目。知っておくとあわてない",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-jidou-teate",
+     "title": "児童手当",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html"
+     ],
+     "need": [
+      "03-3579-2477",
+      "0歳",
+      "10",
+      "10,000円",
+      "12月",
+      "15,000円",
+      "15日",
+      "18歳",
+      "1人",
+      "1階",
+      "22歳",
+      "2か月",
+      "2人",
+      "2日",
+      "30,000円",
+      "30分",
+      "31日",
+      "3子",
+      "3月",
+      "3歳",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "seido-kodomo-iryohi",
+     "title": "子ども医療費助成",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html"
+     ],
+     "need": [
+      "0120-95-0178",
+      "03-3579-2477",
+      "0歳",
+      "10月",
+      "14日",
+      "173-8501",
+      "18歳",
+      "1日",
+      "1階",
+      "2-66-1",
+      "25日",
+      "2日",
+      "30分",
+      "31日",
+      "3月",
+      "5年",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-sukusuku-card",
+     "title": "すくすくカード・すくすくポイント",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004076.html"
+     ],
+     "need": [
+      "03-3579-2475",
+      "10月",
+      "12月",
+      "1日",
+      "2,000",
+      "22番",
+      "31日",
+      "3月",
+      "3歳",
+      "3階",
+      "4月",
+      "8年"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-birthday-support",
+     "title": "バースデーサポート事業",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1047476.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "18歳",
+      "1子",
+      "1歳",
+      "2子",
+      "3子",
+      "7年"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004076.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1047476.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-14",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-14_公園めぐり_こども動物園",
+   "story": null,
+   "type": "park",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-14_公園めぐり_こども動物園/jpg/slide_01.jpg",
+     "sha256": "96436c82f8442fa4bbaea601db38acc56e6a3268349f2e97b37bf86798ef9c8d"
+    },
+    {
+     "path": "2027-01-14_公園めぐり_こども動物園/jpg/slide_02.jpg",
+     "sha256": "8dabcfa07c002b6e0ed4898463960817cbebeec501aa204f4eba601aafe77ac1"
+    },
+    {
+     "path": "2027-01-14_公園めぐり_こども動物園/jpg/slide_03.jpg",
+     "sha256": "9977fafcdc170d338c4308f168c5b5c2c227fdaa73914acd417bd2f4b3d2478f"
+    },
+    {
+     "path": "2027-01-14_公園めぐり_こども動物園/jpg/slide_04.jpg",
+     "sha256": "8973210fa472a8946c628353b06a27b1f9cab691fac5d5ea87c56c44cf821e31"
+    },
+    {
+     "path": "2027-01-14_公園めぐり_こども動物園/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "入園無料で、ポニーやモルモットとふれあえる「板橋こども動物園」をまとめました\n\n・住所：板橋3-50-1（東板橋公園内）\n・開園時間：12〜2月 10時〜16時\n・休園日：月曜（祝日のときは祝日明けの日）\n・入園料：無料\n\n【知っておくと助かる】\n・車で行ける？\n・おむつ替えや授乳は？\n・家からエサを持って行っていい？\n・雨や寒い日は？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の公園を、トイレ・駐車場・遊具・最寄り駅など子連れで行くときに知りたいことつきで紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区公園 #こども動物園 #板橋区役所前 #動物ふれあい",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：こども動物園で動物とふれあおう（入園無料・ポニーは2歳から・冬は16時まで）",
+    "板橋区の子育て情報 2/5枚目。公園めぐり：板橋こども動物園",
+    "板橋区の子育て情報 3/5枚目。こども動物園：ふれあいの時間",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "park-kodomo-zoo",
+     "title": "板橋こども動物園（東板橋公園内）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/doubutsuen/1006627.html",
+      "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1019517.html"
+     ],
+     "need": [
+      "03-3963-8003",
+      "10時",
+      "11時",
+      "11月",
+      "12月",
+      "15分",
+      "1時",
+      "1月",
+      "20分",
+      "29日",
+      "2月",
+      "2歳",
+      "3-50-1",
+      "30分",
+      "3日",
+      "3時",
+      "3月",
+      "45分",
+      "4時",
+      "6年",
+      "8分"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/doubutsuen/1006627.html": [
+     "中止"
+    ],
+    "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1019517.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-19",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-19_児童館めぐり_上板橋",
+   "story": null,
+   "type": "jidoukan",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-19_児童館めぐり_上板橋/jpg/slide_01.jpg",
+     "sha256": "18c988d15f3328afae33329b588acb5acd58345f230659c7b04181941e5ec3fd"
+    },
+    {
+     "path": "2027-01-19_児童館めぐり_上板橋/jpg/slide_02.jpg",
+     "sha256": "2937c3ad06de316d9af662a4f2147d95d3562a1d4c2234cd9fca8686cd5cffe8"
+    },
+    {
+     "path": "2027-01-19_児童館めぐり_上板橋/jpg/slide_03.jpg",
+     "sha256": "7fbcfcd77937b15a70372b7ffcf4ad8b341c2eab669954201b9969b2c23ec495"
+    },
+    {
+     "path": "2027-01-19_児童館めぐり_上板橋/jpg/slide_04.jpg",
+     "sha256": "434602375974c584b90c3394148fca3c1e3543a7756b6b39ccf67643d3c849b0"
+    },
+    {
+     "path": "2027-01-19_児童館めぐり_上板橋/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "0歳から親子で遊べる板橋区の児童館。今回は「CAP'S上板橋児童館」です\n\n・住所：板橋区上板橋2-3-8\n・開館：月曜〜金曜\n・休館日：年末年始（12月29日〜1月3日）\n・電話：03-3933-6970\n\n【知っておくと助かる】\n・1歳になったらクラブは？\n・お昼ごはんは食べられる？\n・土日もミルクのお湯はある？\n・雪や台風の日は？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館（CAP'S）を1館ずつ、開館時間・休館日・行き方などをまとめて紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区児童館 #上板橋 #常盤台 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：CAP'S上板橋児童館に行ってみよう（上板橋駅から徒歩6分・クラブの曜日つき・平日はお昼も食べられる）",
+    "板橋区の子育て情報 2/5枚目。児童館めぐり：CAP'S上板橋児童館",
+    "板橋区の子育て情報 3/5枚目。上板橋のクラブ：年齢別クラブの曜日",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-04",
+     "title": "CAP'S上板橋児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3933-6970",
+      "2-3-8"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-detail-1006950",
+     "title": "CAP'S上板橋児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006950.html"
+     ],
+     "need": [
+      "02",
+      "03-3933-6970",
+      "0歳",
+      "10時",
+      "11時",
+      "12月",
+      "15分",
+      "174-0076",
+      "18歳",
+      "1時",
+      "1月",
+      "1歳",
+      "29日",
+      "2分",
+      "2時",
+      "2歳",
+      "30分",
+      "3日",
+      "3番",
+      "45分",
+      "5時",
+      "6分",
+      "93",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006950.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-20",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-20_制度解説_保育園4月入園",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-20_制度解説_保育園4月入園/jpg/slide_01.jpg",
+     "sha256": "77025c7ead371f196f4f932cfc83c9f0fd7e18c2538ef1579231c9c6193cfd9d"
+    },
+    {
+     "path": "2027-01-20_制度解説_保育園4月入園/jpg/slide_02.jpg",
+     "sha256": "ed691b07dadbb6d3787137d1aad845d9d8953bb0cd7b12c7af34e3b0f2a0af0f"
+    },
+    {
+     "path": "2027-01-20_制度解説_保育園4月入園/jpg/slide_03.jpg",
+     "sha256": "d5d439ae0ebda649fdc36e7cd4360a078fec6936da52930d66fe548f31f27dc4"
+    },
+    {
+     "path": "2027-01-20_制度解説_保育園4月入園/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】4月入園の二次申込は2月12日必着。まだ間に合う保育園の申込みをまとめました\n\n\n【知っておくと助かる】\n・まだ生まれていない\n・郵送するときは？\n・就労証明書は自分で書く？\n・手引はどこでもらえる？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #保活 #保育園 #4月入園",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：4月入園まだ間に合う保育園の申込み（二次は2/12必着・三次は3/24まで・出産前でも申込める）",
+    "板橋区の子育て情報 2/4枚目。令和9年度 4月入所：申込みの期間",
+    "板橋区の子育て情報 3/4枚目。申込みの注意点",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "info-hoikuen-r9-april",
+     "title": "令和9年度4月入所 認可保育施設の申込み",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/azukeru/ninka/1064903/1064905.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
+     ],
+     "need": [
+      "03-3579-2452",
+      "10月",
+      "12日",
+      "15日",
+      "17日",
+      "1日",
+      "23日",
+      "23番",
+      "24日",
+      "26日",
+      "2月",
+      "3か月",
+      "3月",
+      "3階",
+      "4月",
+      "8年",
+      "9年"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/azukeru/ninka/1064903/1064905.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-21",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-21_公園めぐり_城北交通公園",
+   "story": null,
+   "type": "park",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-21_公園めぐり_城北交通公園/jpg/slide_01.jpg",
+     "sha256": "afbd2a4c837caacc98fff25e6444089ed88773bc2c79fd769ef36d2fd4a8904d"
+    },
+    {
+     "path": "2027-01-21_公園めぐり_城北交通公園/jpg/slide_02.jpg",
+     "sha256": "e6acec064942910fbf2858f3230caa30694c672fe8bb3e6d2c300a970706d411"
+    },
+    {
+     "path": "2027-01-21_公園めぐり_城北交通公園/jpg/slide_03.jpg",
+     "sha256": "86c532768ee562d081d3d1e4b80cb5fc835e7decfd2d8a68b9b68dfcad1d2915"
+    },
+    {
+     "path": "2027-01-21_公園めぐり_城北交通公園/jpg/slide_04.jpg",
+     "sha256": "34f36afc977445fec8c42afb3978c6cc2cef50ab4e63065ee9a9498c77ff22fa"
+    },
+    {
+     "path": "2027-01-21_公園めぐり_城北交通公園/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】自転車の練習と本物の機関車。未就学児にうれしい「城北交通公園」をまとめました\n\n・住所：板橋区坂下2-19-1（城北公園内）\n・開園時間：9時〜16時\n・休園日：毎週月曜\n・電話：03-3969-9422\n\n【知っておくと助かる】\n・子どもだけで乗れる？\n・家の自転車を持って行っていい？\n・どんな靴で行けばいい？\n・雨の日は？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の公園を、トイレ・駐車場・遊具・最寄り駅など子連れで行くときに知りたいことつきで紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区公園 #城北交通公園 #蓮根 #自転車デビュー",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：城北交通公園で自転車の練習をしよう（乗り物の貸出は無料・本物のD51・蓮根駅から徒歩5分）",
+    "板橋区の子育て情報 2/5枚目。公園めぐり：城北交通公園",
+    "板橋区の子育て情報 3/5枚目。城北交通公園：借りられる乗り物",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "park-johoku-kotsu",
+     "title": "城北交通公園",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/kotsu/1006631.html",
+      "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015635.html"
+     ],
+     "need": [
+      "03-3969-9422",
+      "10分",
+      "10時",
+      "12",
+      "12月",
+      "15分",
+      "16",
+      "1時",
+      "1月",
+      "2-19-1",
+      "28日",
+      "30分",
+      "3時",
+      "4日",
+      "4時",
+      "51",
+      "5分",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "park-spring-r8",
+     "title": "板橋のさくら情報（令和8年春版）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/bousai/ryokuka/hanatoki/1006676.html"
+     ],
+     "need": [
+      "1-8",
+      "15",
+      "180",
+      "19",
+      "210",
+      "27日",
+      "2日",
+      "2月",
+      "30",
+      "300",
+      "40",
+      "4月",
+      "59",
+      "8年",
+      "900",
+      "9番"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/kotsu/1006631.html": [
+     "中止"
+    ],
+    "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015635.html": [],
+    "https://www.city.itabashi.tokyo.jp/bousai/ryokuka/hanatoki/1006676.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-26",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-26_児童館めぐり_紅梅",
+   "story": null,
+   "type": "jidoukan",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-26_児童館めぐり_紅梅/jpg/slide_01.jpg",
+     "sha256": "be9ffadbd454d598f1dbd4e207769c74e77c868750dc51473feb2aca85eb537d"
+    },
+    {
+     "path": "2027-01-26_児童館めぐり_紅梅/jpg/slide_02.jpg",
+     "sha256": "bbbece0fae34b6e55cb7ceb6864e6a9cd722925f41243995241bcdcf6e95f3ff"
+    },
+    {
+     "path": "2027-01-26_児童館めぐり_紅梅/jpg/slide_03.jpg",
+     "sha256": "90a7b0a0b49fe30eaf16241d4ed62291a241193a996135da357bb99107c5ea5d"
+    },
+    {
+     "path": "2027-01-26_児童館めぐり_紅梅/jpg/slide_04.jpg",
+     "sha256": "e8572c70e5dbe3975190406ce579ccd3ec636317e870a0364f6e550890dfa125"
+    },
+    {
+     "path": "2027-01-26_児童館めぐり_紅梅/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "0歳から親子で遊べる板橋区の児童館。今回は「CAP'S紅梅児童館」です\n\n・住所：板橋区徳丸6-2-10\n・開館：月曜〜金曜 9時〜17時\n・休館日：年末年始（12月29日〜1月3日）\n・電話：03-3934-6477\n\n【知っておくと助かる】\n・お昼ごはんは食べられる？\n・授乳・おむつ替えは？\n・保育園に通っていても行ける？\n・雪や台風の日は？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館（CAP'S）を1館ずつ、開館時間・休館日・行き方などをまとめて紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区児童館 #徳丸 #東武練馬 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：CAP'S紅梅児童館に行ってみよう（お昼はホールで・バス停から徒歩3分・3〜5歳のぞうクラス）",
+    "板橋区の子育て情報 2/5枚目。児童館めぐり：CAP'S紅梅児童館",
+    "板橋区の子育て情報 3/5枚目。紅梅のクラス：年齢別クラス",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-05",
+     "title": "CAP'S紅梅児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3934-6477",
+      "6-2-10"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-detail-1006951",
+     "title": "CAP'S紅梅児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006951.html"
+     ],
+     "need": [
+      "01",
+      "03-3934-6477",
+      "0歳",
+      "10",
+      "10分",
+      "12月",
+      "15分",
+      "175-0083",
+      "18歳",
+      "1時",
+      "1月",
+      "29日",
+      "2番",
+      "3分",
+      "3日",
+      "5時",
+      "8年",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006951.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-27",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-27_制度解説_あいキッズ",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-27_制度解説_あいキッズ/jpg/slide_01.jpg",
+     "sha256": "8d3d2eab4088e8289192564602e86cc598150e520e54b0164c358eeeafb4344d"
+    },
+    {
+     "path": "2027-01-27_制度解説_あいキッズ/jpg/slide_02.jpg",
+     "sha256": "df2863293ca9fc52598fc77a432cd624510cf19d6cdf5f5471293742038d516e"
+    },
+    {
+     "path": "2027-01-27_制度解説_あいキッズ/jpg/slide_03.jpg",
+     "sha256": "fa201e2f1956d419b67895efd3eecb4a6dd1668639eb627542085ce6c37e2a6b"
+    },
+    {
+     "path": "2027-01-27_制度解説_あいキッズ/jpg/slide_04.jpg",
+     "sha256": "dc7e9db6612b28553914638b33b61177505b51675923951771d3d5c626a31e45"
+    },
+    {
+     "path": "2027-01-27_制度解説_あいキッズ/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】放課後に小学校で遊べる「あいキッズ」。申込みがまだの方へ\n\n・あいキッズってなに？　区立小学校の校庭や体育館などで、放課後に遊んだり体験したりする場所\n・どんな種類があるの？　だれでも使えるさんさんタイムと、保護者が働いている家庭のきらきらタイム\n・何時まで？　さんさんタイムは午後5時まで（10月〜2月は午後4時30分）\n\n【知っておくと助かる】\n・窓口に行くなら？\n・初めて使うときは？\n・きらきらとさんさん、両方申込む？\n・月の途中から使い始めたら？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #あいキッズ #新1年生 #小学校入学",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：新1年生の放課後あいキッズ（全51小学校の校庭や図書室で・二次受付は2/1から・午前中がスムーズ）",
+    "板橋区の子育て情報 2/5枚目。あいキッズ",
+    "板橋区の子育て情報 3/5枚目。令和9年度 きらきらタイム：申込みの期間",
+    "板橋区の子育て情報 4/5枚目。申込みでつまずかないために",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "info-aikids",
+     "title": "あいキッズ（放課後対策事業）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html",
+      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html",
+      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html"
+     ],
+     "need": [
+      "03-3579-2637",
+      "10月",
+      "12月",
+      "15日",
+      "1日",
+      "1月",
+      "20日",
+      "29日",
+      "2月",
+      "30分",
+      "3日",
+      "3月",
+      "4時",
+      "4月",
+      "51",
+      "5時",
+      "6年",
+      "6時",
+      "7時",
+      "8年",
+      "8日",
+      "9年",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html": [
+     "休止"
+    ],
+    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html": [],
+    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-28",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-28_公園めぐり_城北中央公園",
+   "story": null,
+   "type": "park",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-28_公園めぐり_城北中央公園/jpg/slide_01.jpg",
+     "sha256": "bdbc714b8596ccf25b631ed51ef87ddce671b3bc432dc9610b72a5983610752d"
+    },
+    {
+     "path": "2027-01-28_公園めぐり_城北中央公園/jpg/slide_02.jpg",
+     "sha256": "0bf066446b54d75ecc4883da09cbf2047fc355e5942737664b4ca4571cea6987"
+    },
+    {
+     "path": "2027-01-28_公園めぐり_城北中央公園/jpg/slide_03.jpg",
+     "sha256": "e19665a679c2b8156d54a9983541428fb3ed1427be3135c81c2f3fe72cee040d"
+    },
+    {
+     "path": "2027-01-28_公園めぐり_城北中央公園/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】柵で囲まれた未就学児専用の広場がある「都立城北中央公園」をまとめました\n\n・場所：板橋区桜川1・小茂根5 ほか\n・入園：いつでも入れて、無料\n・駐車場：有料。台数が少なめ\n・サービスセンター：03-3931-3650\n\n【知っておくと助かる】\n・小さい子が安心して遊べる？\n・車で行ける？\n・年末年始は？\n・春のおすすめは？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の公園を、トイレ・駐車場・遊具・最寄り駅など子連れで行くときに知りたいことつきで紹介しています\n\n出典：東京都公園協会・板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区公園 #城北中央公園 #上板橋 #小茂根",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：都立城北中央公園に行ってみよう（未就学児専用の広場・入園は無料・春は桜が約180本）",
+    "板橋区の子育て情報 2/4枚目。公園めぐり：都立城北中央公園",
+    "板橋区の子育て情報 3/4枚目。子連れで行く前にここをチェック",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "park-johoku-chuo",
+     "title": "都立城北中央公園",
+     "urls": [
+      "https://www.tokyo-park.or.jp/park/format/index022.html",
+      "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015637.html",
+      "https://www.city.itabashi.tokyo.jp/bousai/ryokuka/hanatoki/1006676.html"
+     ],
+     "need": [
+      "03-3931-3650",
+      "15分",
+      "180",
+      "20分",
+      "8年"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.tokyo-park.or.jp/park/format/index022.html": [],
+    "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015637.html": [],
+    "https://www.city.itabashi.tokyo.jp/bousai/ryokuka/hanatoki/1006676.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-01-30",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-01-30_保存版まとめ_引っ越してきたら",
+   "story": null,
+   "type": "matome",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-01-30_保存版まとめ_引っ越してきたら/jpg/slide_01.jpg",
+     "sha256": "1074cb967d5e0014ec2238562d477c3ddf62433feae71186970c1732fef33d60"
+    },
+    {
+     "path": "2027-01-30_保存版まとめ_引っ越してきたら/jpg/slide_02.jpg",
+     "sha256": "475148c5ccd3e455b8539f006c54ae8df64e91d23e4f3561230e92435d5ff29f"
+    },
+    {
+     "path": "2027-01-30_保存版まとめ_引っ越してきたら/jpg/slide_03.jpg",
+     "sha256": "2d6a233edf0a15e39ccbf230a96c00e6f84e1ddd593f212719a18f206e208533"
+    },
+    {
+     "path": "2027-01-30_保存版まとめ_引っ越してきたら/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "春に板橋区へ引っ越してくる子育て家庭へ。期限のある手続きを先にまとめました\n\n・児童手当\n・子ども医療証\n・すくすくカード（3歳未満）\n・バースデーサポート\n\n【知っておくと助かる】\n・児童手当と医療証、窓口はどこ？\n・平日に行けない\n・区内で引っ越した\n・近くの児童館を知りたい\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て情報を、保存して見返せるようにまとめています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区ママ #保存版 #引っ越し #転入手続き",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：板橋区に引っ越してきたらやること（期限は14日・15日・すくすくカードは郵送・都内からの転入も）",
+    "板橋区の子育て情報 2/4枚目。期限のある手続き",
+    "板橋区の子育て情報 3/4枚目。引っ越しであわてないために",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-jidou-teate",
+     "title": "児童手当",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html"
+     ],
+     "need": [
+      "03-3579-2477",
+      "0歳",
+      "10",
+      "10,000円",
+      "12月",
+      "15,000円",
+      "15日",
+      "18歳",
+      "1人",
+      "1階",
+      "22歳",
+      "2か月",
+      "2人",
+      "2日",
+      "30,000円",
+      "30分",
+      "31日",
+      "3子",
+      "3月",
+      "3歳",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "seido-kodomo-iryohi",
+     "title": "子ども医療費助成",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html"
+     ],
+     "need": [
+      "0120-95-0178",
+      "03-3579-2477",
+      "0歳",
+      "10月",
+      "14日",
+      "173-8501",
+      "18歳",
+      "1日",
+      "1階",
+      "2-66-1",
+      "25日",
+      "2日",
+      "30分",
+      "31日",
+      "3月",
+      "5年",
+      "5時",
+      "6番",
+      "8時",
+      "9時"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-sukusuku-card",
+     "title": "すくすくカード・すくすくポイント",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004076.html"
+     ],
+     "need": [
+      "03-3579-2475",
+      "10月",
+      "12月",
+      "1日",
+      "2,000",
+      "22番",
+      "31日",
+      "3月",
+      "3歳",
+      "3階",
+      "4月",
+      "8年"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-birthday-support",
+     "title": "バースデーサポート事業",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1047476.html"
+     ],
+     "need": [
+      "03-3579-2313",
+      "18歳",
+      "1子",
+      "1歳",
+      "2子",
+      "3子",
+      "7年"
+     ],
+     "dates": []
+    },
+    {
+     "id": "info-caps-howto",
+     "title": "CAP'S（児童館）の情報の見つけ方",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html",
+      "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html"
+     ],
+     "need": [
+      "0歳",
+      "26",
+      "28年",
+      "3か月"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/1063956.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1063955/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053072.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1004627.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053001.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/1053047.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/iryohi/1053428/index.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004076.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1047476.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kosodate/ninshin/shusan/1004080.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-02-02",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-02-02_児童館めぐり_さかうえ",
+   "story": null,
+   "type": "jidoukan",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-02-02_児童館めぐり_さかうえ/jpg/slide_01.jpg",
+     "sha256": "6d7fb6bb64cd189589f7af642542c5bcc52c6ddf4abd9c525ab67769e92b46c2"
+    },
+    {
+     "path": "2027-02-02_児童館めぐり_さかうえ/jpg/slide_02.jpg",
+     "sha256": "028902d73f22efbc111ec6dd8bc4d9b6fe0239b4ecf1051d2ec93063a7ca7515"
+    },
+    {
+     "path": "2027-02-02_児童館めぐり_さかうえ/jpg/slide_03.jpg",
+     "sha256": "b15f9f9c6e06d29467b10eb6dcd7b54bd8bcd98c26dc8b5e80a31193679551e2"
+    },
+    {
+     "path": "2027-02-02_児童館めぐり_さかうえ/jpg/slide_04.jpg",
+     "sha256": "ceab759fb05e468df3c3fabb998d82026eb56be7ccd5661d07fc442cee29a488"
+    },
+    {
+     "path": "2027-02-02_児童館めぐり_さかうえ/jpg/slide_05.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "0歳から親子で遊べる板橋区の児童館。今回は「CAP'Sさかうえ児童館」です\n\n・住所：板橋区小豆沢1-20-17\n・開館：月曜〜金曜 9時〜17時\n・休館日：年末年始（12月29日〜1月3日）\n・電話：03-3965-9733\n\n【知っておくと助かる】\n・お昼ごはんは食べられる？\n・土日もミルクのお湯はある？\n・土日に子どもだけで行くときは？\n・雪や台風の日は？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の児童館（CAP'S）を1館ずつ、開館時間・休館日・行き方などをまとめて紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区児童館 #小豆沢 #志村坂上 #板橋区",
+   "alts": [
+    "板橋区の子育て情報 1/5枚目。表紙：CAP'Sさかうえ児童館に行ってみよう（バス停から徒歩1分・2、3か月児の会あり・平日はお昼も食べられる）",
+    "板橋区の子育て情報 2/5枚目。児童館めぐり：CAP'Sさかうえ児童館",
+    "板橋区の子育て情報 3/5枚目。さかうえのプログラム：年齢・目的別のクラス",
+    "板橋区の子育て情報 4/5枚目。行く前に知っておきたいこと",
+    "板橋区の子育て情報 5/5枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "jidoukan-06",
+     "title": "CAP'Sさかうえ児童館",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html"
+     ],
+     "need": [
+      "03-3965-9733",
+      "1-20-17"
+     ],
+     "dates": []
+    },
+    {
+     "id": "jidoukan-detail-1006952",
+     "title": "CAP'Sさかうえ児童館（くわしい情報）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006952.html"
+     ],
+     "need": [
+      "03-3965-9733",
+      "0歳",
+      "12月",
+      "17",
+      "174-0051",
+      "18歳",
+      "1分",
+      "1時",
+      "1月",
+      "20番",
+      "29日",
+      "3日",
+      "5時",
+      "9分",
+      "9時"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004483.html": [],
+    "https://www.city.itabashi.tokyo.jp/kusei/soshiki/kodomokatei/jidoukan/1006952.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-02-03",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-02-03_制度解説_児童育成手当",
+   "story": null,
+   "type": "seido",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-02-03_制度解説_児童育成手当/jpg/slide_01.jpg",
+     "sha256": "c8be6c16b6da82fad9ef5f92fa5cdfa906e1af470daa7bc3b1c556df8c481acf"
+    },
+    {
+     "path": "2027-02-03_制度解説_児童育成手当/jpg/slide_02.jpg",
+     "sha256": "903dc8a6b92c2485a2e5ab1479e94d5558a7f58903b4e30d8a6ec7c21714eb57"
+    },
+    {
+     "path": "2027-02-03_制度解説_児童育成手当/jpg/slide_03.jpg",
+     "sha256": "33a3f3ad4b74e18fd461e00cb5ac06a37d61f1a224f3969f73e06c1f6a2c7c8b"
+    },
+    {
+     "path": "2027-02-03_制度解説_児童育成手当/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】ひとり親家庭などの子ども1人に月13,500円。児童育成手当のまとめ\n\n・誰がもらえるの？　ひとり親家庭などの子を育てている方（子が18歳になった最初の3月31日まで）\n・いくらもらえるの？　子ども1人につき月13,500円\n・いつもらえるの？　6月・10月・2月の15日に、それぞれ4か月分\n\n【損しないために】\n・いつの分からもらえる？\n・前に所得で対象外だった\n・どうやって申請する？\n・窓口に行くのが難しい\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #児童育成手当 #ひとり親 #子育て支援",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：児童育成手当のきほん（子ども1人 月13,500円・年3回の支給・所得の限度額が変わった）",
+    "板橋区の子育て情報 2/4枚目。児童育成手当",
+    "板橋区の子育て情報 3/4枚目。損しないために：申請で損しないポイント",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "seido-ikusei-teate",
+     "title": "児童育成手当（育成手当）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1004635.html"
+     ],
+     "need": [
+      "03-3579-2477",
+      "10",
+      "10月",
+      "11",
+      "12",
+      "13,500円",
+      "15日",
+      "18歳",
+      "1人",
+      "1月",
+      "2月",
+      "31日",
+      "3月",
+      "5月",
+      "6月",
+      "8年",
+      "9月"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/kosodate/teate/teate/1004635.html": []
+   },
+   "blockers": []
+  },
+  {
+   "date": "2027-02-25",
+   "slot": "night",
+   "time": "21:00",
+   "slot_name": "夜21時",
+   "folder": "2027-02-25_公園めぐり_梅と早咲きの桜",
+   "story": null,
+   "type": "park",
+   "manual": false,
+   "images": [
+    {
+     "path": "2027-02-25_公園めぐり_梅と早咲きの桜/jpg/slide_01.jpg",
+     "sha256": "8a119088465eb4279a03b96a499934c309a382792b8c19472af41593e8fe6165"
+    },
+    {
+     "path": "2027-02-25_公園めぐり_梅と早咲きの桜/jpg/slide_02.jpg",
+     "sha256": "5c682f57e07bd9d2e64bd0ad3858c1c3d5bfed2d3453c58c63c4da592efff20d"
+    },
+    {
+     "path": "2027-02-25_公園めぐり_梅と早咲きの桜/jpg/slide_03.jpg",
+     "sha256": "099f538c2dc248130e4126b219262ff21f6c9dafa2cab0cb75a734dd2db8fada"
+    },
+    {
+     "path": "2027-02-25_公園めぐり_梅と早咲きの桜/jpg/slide_04.jpg",
+     "sha256": "36f4b7b9f8d75f19413642b49660b560dce2a045b91045abb3c40e666ef6547c"
+    }
+   ],
+   "caption": "【板橋区】ひと足早く春を見つけに。梅の公園と、早咲きの桜をまとめました\n\n・場所：板橋区赤塚5-35-27\n・梅：約200本\n・問い合わせ（みどりと公園課）：03-3579-2525\n\n【知っておくと助かる】\n・梅まつりはいつ？\n・早咲きの桜はどこ？\n・咲き具合を知りたい\n・3月下旬からのおすすめは？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の公園を、トイレ・駐車場・遊具・最寄り駅など子連れで行くときに知りたいことつきで紹介しています\n\n出典：板橋区公式サイト（12月17日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区公園 #梅 #赤塚 #春のおでかけ",
+   "alts": [
+    "板橋区の子育て情報 1/4枚目。表紙：ひと足早く春を見つけに行こう（梅が約200本・3月上旬は梅まつり・早咲きのカワヅザクラ）",
+    "板橋区の子育て情報 2/4枚目。公園めぐり：赤塚溜池公園",
+    "板橋区の子育て情報 3/4枚目。春のおでかけここをチェック",
+    "板橋区の子育て情報 4/4枚目。さいごのスライド：毎日の投稿予定と、板橋区の公式アカウントではないことのお知らせ"
+   ],
+   "checks": [
+    {
+     "id": "park-akatsuka-tameike",
+     "title": "赤塚溜池公園",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006613.html",
+      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006593.html"
+     ],
+     "need": [
+      "03-3579-2525",
+      "15分",
+      "200",
+      "27",
+      "35番",
+      "3月"
+     ],
+     "dates": []
+    },
+    {
+     "id": "park-spring-r8",
+     "title": "板橋のさくら情報（令和8年春版）",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/bousai/ryokuka/hanatoki/1006676.html"
+     ],
+     "need": [
+      "1-8",
+      "15",
+      "180",
+      "19",
+      "210",
+      "27日",
+      "2日",
+      "2月",
+      "30",
+      "300",
+      "40",
+      "4月",
+      "59",
+      "8年",
+      "900",
+      "9番"
+     ],
+     "dates": []
+    },
+    {
+     "id": "park-mitsugi-boat",
+     "title": "見次公園の手漕ぎボート",
+     "urls": [
+      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006645.html"
+     ],
+     "need": [
+      "10時",
+      "10月",
+      "1歳",
+      "20日",
+      "290円",
+      "30分",
+      "31日",
+      "3月",
+      "4-59-1",
+      "4時",
+      "5時",
+      "6分"
+     ],
+     "dates": []
+    }
+   ],
+   "alarm_before": {
+    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006613.html": [],
+    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006593.html": [],
+    "https://www.city.itabashi.tokyo.jp/bousai/ryokuka/hanatoki/1006676.html": [],
+    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006645.html": [
+     "中止"
+    ]
+   },
+   "blockers": []
+  }
+ ]
+}
