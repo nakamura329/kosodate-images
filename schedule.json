@@ -1,649 +1,6 @@
 {
- "made_at": "2027-01-01T03:08:31",
+ "made_at": "2027-01-02T03:07:08",
  "jobs": [
-  {
-   "date": "2027-01-01",
-   "slot": "evening",
-   "time": "18:00",
-   "slot_name": "夕方",
-   "folder": "2026-12-28〜2027-01-03_ストーリーズ",
-   "story": "story_0101_1_お知らせ",
-   "type": "story",
-   "manual": false,
-   "images": [],
-   "caption": "",
-   "alts": [],
-   "checks": [
-    {
-     "id": "event-minamimaeno-20261228-oshogatsu",
-     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
-     ],
-     "need": [
-      "0歳",
-      "10時",
-      "11時",
-      "15分",
-      "30分",
-      "45分",
-      "5歳"
-     ],
-     "dates": [
-      [
-       "2026年12月28日",
-       "12月28日",
-       "28日（月曜日）",
-       "28日(月曜日)",
-       "令和8年12月28日"
-      ]
-     ]
-    },
-    {
-     "id": "info-caps-nenmatsu",
-     "title": "CAP'S（児童館）へ行こう！（開館日・休館日）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html"
-     ],
-     "need": [
-      "03-3579-2475",
-      "0歳",
-      "12月",
-      "18歳",
-      "1時",
-      "1月",
-      "29日",
-      "3日",
-      "5時",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "info-aikids",
-     "title": "あいキッズ（放課後対策事業）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html",
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html",
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html"
-     ],
-     "need": [
-      "03-3579-2637",
-      "10月",
-      "12月",
-      "15日",
-      "1人",
-      "1日",
-      "1月",
-      "20日",
-      "29日",
-      "2月",
-      "30分",
-      "3日",
-      "3月",
-      "4時",
-      "4月",
-      "51",
-      "5時",
-      "6年",
-      "6時",
-      "7時",
-      "8年",
-      "8日",
-      "9年",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "deadline-satogaeri-kenshin-r8",
-     "title": "里帰り出産等による妊婦健康診査等助成金",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
-     ],
-     "need": [
-      "03-3579-2313",
-      "12月",
-      "14",
-      "1か月",
-      "1年",
-      "1月",
-      "2月",
-      "3か月",
-      "5,460円",
-      "8年",
-      "8日",
-      "9年"
-     ],
-     "dates": [
-      [
-       "2027年1月8日",
-       "1月8日",
-       "8日（金曜日）",
-       "8日(金曜日)",
-       "令和9年1月8日"
-      ]
-     ]
-    },
-    {
-     "id": "event-money-seminar-hitorioya",
-     "title": "子育てマネーセミナー（ひとり親家庭等対象）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html"
-     ],
-     "need": [
-      "03-6909-6205",
-      "1月",
-      "20",
-      "2027年",
-      "21日",
-      "24日",
-      "2時",
-      "4時"
-     ],
-     "dates": [
-      [
-       "2027年1月24日",
-       "1月24日",
-       "24日（日曜日）",
-       "24日(日曜日)",
-       "令和9年1月24日"
-      ]
-     ]
-    }
-   ],
-   "alarm_before": {
-    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html": [],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html": [
-     "休止"
-    ],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html": [],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html": []
-   },
-   "blockers": [
-    "JPEGがない：story_0101_1_お知らせ.jpg（render.py を実行）"
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "slot": "morning",
-   "time": "08:00",
-   "slot_name": "朝",
-   "folder": "2026-12-28〜2027-01-03_ストーリーズ",
-   "story": "story_0101_2_締め切り",
-   "type": "story",
-   "manual": false,
-   "images": [],
-   "caption": "",
-   "alts": [],
-   "checks": [
-    {
-     "id": "event-minamimaeno-20261228-oshogatsu",
-     "title": "【CAP'S南前野児童館】子育て応援教室「お正月飾り作り」",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html"
-     ],
-     "need": [
-      "0歳",
-      "10時",
-      "11時",
-      "15分",
-      "30分",
-      "45分",
-      "5歳"
-     ],
-     "dates": [
-      [
-       "2026年12月28日",
-       "12月28日",
-       "28日（月曜日）",
-       "28日(月曜日)",
-       "令和8年12月28日"
-      ]
-     ]
-    },
-    {
-     "id": "info-caps-nenmatsu",
-     "title": "CAP'S（児童館）へ行こう！（開館日・休館日）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html"
-     ],
-     "need": [
-      "03-3579-2475",
-      "0歳",
-      "12月",
-      "18歳",
-      "1時",
-      "1月",
-      "29日",
-      "3日",
-      "5時",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "info-aikids",
-     "title": "あいキッズ（放課後対策事業）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html",
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html",
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html"
-     ],
-     "need": [
-      "03-3579-2637",
-      "10月",
-      "12月",
-      "15日",
-      "1人",
-      "1日",
-      "1月",
-      "20日",
-      "29日",
-      "2月",
-      "30分",
-      "3日",
-      "3月",
-      "4時",
-      "4月",
-      "51",
-      "5時",
-      "6年",
-      "6時",
-      "7時",
-      "8年",
-      "8日",
-      "9年",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "deadline-satogaeri-kenshin-r8",
-     "title": "里帰り出産等による妊婦健康診査等助成金",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
-     ],
-     "need": [
-      "03-3579-2313",
-      "12月",
-      "14",
-      "1か月",
-      "1年",
-      "1月",
-      "2月",
-      "3か月",
-      "5,460円",
-      "8年",
-      "8日",
-      "9年"
-     ],
-     "dates": [
-      [
-       "2027年1月8日",
-       "1月8日",
-       "8日（金曜日）",
-       "8日(金曜日)",
-       "令和9年1月8日"
-      ]
-     ]
-    },
-    {
-     "id": "event-money-seminar-hitorioya",
-     "title": "子育てマネーセミナー（ひとり親家庭等対象）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html"
-     ],
-     "need": [
-      "03-6909-6205",
-      "1月",
-      "20",
-      "2027年",
-      "21日",
-      "24日",
-      "2時",
-      "4時"
-     ],
-     "dates": [
-      [
-       "2027年1月24日",
-       "1月24日",
-       "24日（日曜日）",
-       "24日(日曜日)",
-       "令和9年1月24日"
-      ]
-     ]
-    }
-   ],
-   "alarm_before": {
-    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/minamikmaeno/1004576.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html": [],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html": [
-     "休止"
-    ],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html": [],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html": []
-   },
-   "blockers": [
-    "JPEGがない：story_0101_2_締め切り.jpg（render.py を実行）"
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "slot": "night",
-   "time": "21:00",
-   "slot_name": "夜21時",
-   "folder": "2027-01-01_保存版まとめ_1月の予定と締め切り",
-   "story": null,
-   "type": "matome",
-   "manual": false,
-   "images": [
-    {
-     "path": "2027-01-01_保存版まとめ_1月の予定と締め切り/jpg/slide_01.jpg",
-     "sha256": "2d1869a146dec79f6a1002f323f7dbff3ef59bf1a6755a39fb78004789498d74"
-    },
-    {
-     "path": "2027-01-01_保存版まとめ_1月の予定と締め切り/jpg/slide_02.jpg",
-     "sha256": "4b7eb2b66bccfc7b2216423397cd9da4c36d72f50f15082a419e717a22616cf5"
-    }
-   ],
-   "caption": "板橋区の子育て、1月〜2月はじめの「開く日」と「締め切り」をまとめました\n\n・1月4日(月) CAP'S（児童館）が開く／1月5日(火) こども動物園・交通公園・つり堀が開く\n・1月8日(金) あいキッズ「きらきらタイム」一斉受付と、里帰り出産の健診代の助成（確定申告に使う人）の締め切り\n・1月21日(木) ひとり親向けマネーセミナーの申込み締め切り（1月24日・Zoom）\n・2月12日(金) 保育園の4月入園 二次申込みの締め切り（郵送は必着）\n・問い合わせ先の電話番号は画像にまとめました\n\n【知っておくと助かる】\n・就労証明書はいつのもの？\n・保育園の申込みを郵送したい\n・まだ生まれていないけど\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て情報を、保存して見返せるようにまとめています\n\n出典：板橋区公式サイト（12月22日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区ママ #締め切り #保育園入園 #板橋区",
-   "alts": [
-    "板橋区の子育て情報 1/2枚目。表紙：1月の開く日と締め切りまとめ（1/4 児童館が開く・1/8 締め切りが2つ・2/12 保育園の4月入園）",
-    "板橋区の子育て情報 2/2枚目。年明けに開く日"
-   ],
-   "checks": [
-    {
-     "id": "info-caps-nenmatsu",
-     "title": "CAP'S（児童館）へ行こう！（開館日・休館日）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html"
-     ],
-     "need": [
-      "03-3579-2475",
-      "0歳",
-      "12月",
-      "18歳",
-      "1時",
-      "1月",
-      "29日",
-      "3日",
-      "5時",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "park-kodomo-zoo",
-     "title": "板橋こども動物園（東板橋公園内）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/doubutsuen/1006627.html",
-      "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1019517.html"
-     ],
-     "need": [
-      "03-3963-8003",
-      "10時",
-      "11時",
-      "11月",
-      "12月",
-      "15分",
-      "1時",
-      "1月",
-      "20分",
-      "29日",
-      "2月",
-      "2歳",
-      "3-50-1",
-      "30分",
-      "3日",
-      "3時",
-      "3月",
-      "45分",
-      "4時",
-      "6年",
-      "8分"
-     ],
-     "dates": []
-    },
-    {
-     "id": "park-johoku-kotsu",
-     "title": "城北交通公園",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/kotsu/1006631.html",
-      "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015635.html"
-     ],
-     "need": [
-      "03-3969-9422",
-      "10分",
-      "10時",
-      "12",
-      "12月",
-      "15分",
-      "16",
-      "1時",
-      "1月",
-      "2-19-1",
-      "28日",
-      "30分",
-      "3時",
-      "4日",
-      "4時",
-      "51",
-      "5分",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "park-hikawa-tsuribori",
-     "title": "氷川つり堀公園",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006642.html"
-     ],
-     "need": [
-      "03-3579-2532",
-      "10分",
-      "12月",
-      "15",
-      "1日",
-      "1月",
-      "21番",
-      "28日",
-      "30分",
-      "3時",
-      "4日",
-      "4時",
-      "6月",
-      "7月",
-      "8日",
-      "8時",
-      "8月",
-      "9時",
-      "9月"
-     ],
-     "dates": []
-    },
-    {
-     "id": "info-aeon-soudan",
-     "title": "子育て出張相談（イオン）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
-     ],
-     "need": [
-      "03-3579-2452",
-      "10時",
-      "12日",
-      "14日",
-      "19日",
-      "1分",
-      "1月",
-      "2-6-1",
-      "21日",
-      "26日",
-      "28日",
-      "29日",
-      "2時",
-      "31日",
-      "3階",
-      "4-21-22",
-      "4時",
-      "5日",
-      "7日",
-      "9分"
-     ],
-     "dates": []
-    },
-    {
-     "id": "info-aikids",
-     "title": "あいキッズ（放課後対策事業）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html",
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html",
-      "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html"
-     ],
-     "need": [
-      "03-3579-2637",
-      "10月",
-      "12月",
-      "15日",
-      "1人",
-      "1日",
-      "1月",
-      "20日",
-      "29日",
-      "2月",
-      "30分",
-      "3日",
-      "3月",
-      "4時",
-      "4月",
-      "51",
-      "5時",
-      "6年",
-      "6時",
-      "7時",
-      "8年",
-      "8日",
-      "9年",
-      "9時"
-     ],
-     "dates": []
-    },
-    {
-     "id": "deadline-satogaeri-kenshin-r8",
-     "title": "里帰り出産等による妊婦健康診査等助成金",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html"
-     ],
-     "need": [
-      "03-3579-2313",
-      "12月",
-      "14",
-      "1か月",
-      "1年",
-      "1月",
-      "2月",
-      "3か月",
-      "5,460円",
-      "8年",
-      "8日",
-      "9年"
-     ],
-     "dates": [
-      [
-       "2027年1月8日",
-       "1月8日",
-       "8日（金曜日）",
-       "8日(金曜日)",
-       "令和9年1月8日"
-      ]
-     ]
-    },
-    {
-     "id": "event-money-seminar-hitorioya",
-     "title": "子育てマネーセミナー（ひとり親家庭等対象）",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html"
-     ],
-     "need": [
-      "03-6909-6205",
-      "1月",
-      "20",
-      "2027年",
-      "21日",
-      "24日",
-      "2時",
-      "4時"
-     ],
-     "dates": [
-      [
-       "2027年1月24日",
-       "1月24日",
-       "24日（日曜日）",
-       "24日(日曜日)",
-       "令和9年1月24日"
-      ]
-     ]
-    },
-    {
-     "id": "info-hoikuen-r9-april",
-     "title": "令和9年度4月入所 認可保育施設の申込み",
-     "urls": [
-      "https://www.city.itabashi.tokyo.jp/kosodate/azukeru/ninka/1064903/1064905.html",
-      "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html"
-     ],
-     "need": [
-      "03-3579-2452",
-      "10月",
-      "12日",
-      "15日",
-      "17日",
-      "1日",
-      "23日",
-      "23番",
-      "24日",
-      "26日",
-      "2月",
-      "3か月",
-      "3月",
-      "3階",
-      "4月",
-      "8年",
-      "9年"
-     ],
-     "dates": []
-    }
-   ],
-   "alarm_before": {
-    "https://www.city.itabashi.tokyo.jp/kosodate/asobiba/jidoukan/1004482.html": [],
-    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/doubutsuen/1006627.html": [
-     "中止"
-    ],
-    "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1019517.html": [],
-    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/kotsu/1006631.html": [
-     "中止"
-    ],
-    "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015635.html": [],
-    "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/1006642.html": [
-     "終了しました"
-    ],
-    "https://www.city.itabashi.tokyo.jp/kosodate/soudan/kosodate/1004703.html": [],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1036388.html": [
-     "休止"
-    ],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1065869.html": [],
-    "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/houkago/aikids/1012771.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html": [],
-    "https://www.city.itabashi.tokyo.jp/kosodate/azukeru/ninka/1064903/1064905.html": []
-   },
-   "blockers": []
-  },
   {
    "date": "2027-01-02",
    "slot": "evening",
@@ -653,7 +10,12 @@
    "story": "story_0102_1_お知らせ",
    "type": "story",
    "manual": false,
-   "images": [],
+   "images": [
+    {
+     "path": "2026-12-28〜2027-01-03_ストーリーズ/jpg/story_0102_1_お知らせ.jpg",
+     "sha256": "bcd6ebd6cf7a89b33bbcb09e6d31507cfb16bd6da41b645c3ae65eedde97c83f"
+    }
+   ],
    "caption": "",
    "alts": [],
    "checks": [
@@ -806,9 +168,7 @@
     "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
     "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html": []
    },
-   "blockers": [
-    "JPEGがない：story_0102_1_お知らせ.jpg（render.py を実行）"
-   ]
+   "blockers": []
   },
   {
    "date": "2027-01-02",
@@ -819,7 +179,12 @@
    "story": "story_0102_2_締め切り",
    "type": "story",
    "manual": false,
-   "images": [],
+   "images": [
+    {
+     "path": "2026-12-28〜2027-01-03_ストーリーズ/jpg/story_0102_2_締め切り.jpg",
+     "sha256": "6db0a471993ecf21f32d2752aed99be80818202746f23b46963fc1035435f9c4"
+    }
+   ],
    "caption": "",
    "alts": [],
    "checks": [
@@ -972,9 +337,7 @@
     "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
     "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html": []
    },
-   "blockers": [
-    "JPEGがない：story_0102_2_締め切り.jpg（render.py を実行）"
-   ]
+   "blockers": []
   },
   {
    "date": "2027-01-02",
@@ -988,30 +351,30 @@
    "images": [
     {
      "path": "2027-01-02_制度解説_ベビーシッター助成/jpg/slide_01.jpg",
-     "sha256": "207b654dde1086c63b5a7c6c1992060cae9f283960b9acc163492287ce4a1319"
+     "sha256": "fe8ec5027ed1c49c41b3a695846139fe905b52a22cc6ebce04af088949609e6c"
     },
     {
      "path": "2027-01-02_制度解説_ベビーシッター助成/jpg/slide_02.jpg",
-     "sha256": "5144915ea49ab52c46efef854a508465cf9a33bed4eda132f4b81b351c925305"
+     "sha256": "2ac314a9711f94f526a7fce62c28cb96bbcfe966c136bc8697e242637566a01b"
     },
     {
      "path": "2027-01-02_制度解説_ベビーシッター助成/jpg/slide_03.jpg",
-     "sha256": "490b9a8d216ddfa8734baec14bdb479272aa00cab05fc3faccadd9fa479c41a3"
+     "sha256": "91ece0c941c87508de9252e3ea4ee9d9c9b4d5b78e830d5602ef6bece88cd8cc"
     },
     {
      "path": "2027-01-02_制度解説_ベビーシッター助成/jpg/slide_04.jpg",
-     "sha256": "ffb4c25249eb4a831d924024b3f28ea4da5fd93a3712580515cc5ea860da21a6"
+     "sha256": "90146a2741833c0b3a5741a69d5c69485253c84b61c96d49c0bb67f8ebdc0051"
     },
     {
      "path": "2027-01-02_制度解説_ベビーシッター助成/jpg/slide_05.jpg",
-     "sha256": "449200b4957c8d8631cf273de75d831adba8ccb1326aa3dc14ebebd69a76b25e"
+     "sha256": "ca794d7cc57ba60e45ca936ac0301d294dc1d4c186999dba6bf7445cf648b71c"
     },
     {
      "path": "2027-01-02_制度解説_ベビーシッター助成/jpg/slide_06.jpg",
      "sha256": "6c6e70c7788304be6301948817e9f55ad726ec52f1ffdf1898736748e59e2ba7"
     }
    ],
-   "caption": "板橋区で急な用事のとき、ベビーシッターを頼むと1時間2,500円まで区の助成があります\n\n・だれが使える？　板橋区に住んでいて、急な用事などで一時的に子どもを見てほしい親\n・いくら助成される？　1時間最大2,500円夜10時〜朝7時は最大3,500円\n・何時間まで？　子ども1人 1年（4月〜3月）に144時間ひとり親・双子など・障がい児は288時間\n\n【知っておくと助かる】\n・申請が間に合わなかった\n・いつ振り込まれる？\n・子どもが病気のときは？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（12月23日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #ベビーシッター #子育て支援 #板橋区",
+   "caption": "板橋区で急な用事のとき、ベビーシッターを頼むと1時間2,500円まで区の助成があります\n\n・だれが使える？　板橋区に住んでいて、急な用事などで一時的に子どもを見てほしい親\n・いくら助成される？　1時間最大2,500円夜10時〜朝7時は最大3,500円\n・何時間まで？　子ども1人 1年（4月〜3月）に144時間ひとり親・双子など・障がい児は288時間\n\n【知っておくと助かる】\n・申請が間に合わなかった\n・いつ振り込まれる？\n・子どもが病気のときは？\n→ 答えは画像に\n\nくわしくは画像をスワイプしてね\n保存して見返してね\n\n板橋区の子育て制度（手当・助成・手続き）を、対象・金額・申請方法がわかるようにやさしく解説しています\n\n出典：板橋区公式サイト（1月1日時点）\n※板橋区の公式アカウントではありません。最新の情報は区の公式サイトでご確認ください\n\n#板橋区子育て #板橋区子育て支援 #ベビーシッター #子育て支援 #板橋区",
    "alts": [
     "板橋区の子育て情報 1/6枚目。表紙：シッター代を1時間2,500円まで区が助成（小学校に入る前の子・1年に144時間まで・使った次の月に申請）",
     "板橋区の子育て情報 2/6枚目。だれが・いくら？",
@@ -1075,7 +438,12 @@
    "story": "story_0103_1_お知らせ",
    "type": "story",
    "manual": false,
-   "images": [],
+   "images": [
+    {
+     "path": "2026-12-28〜2027-01-03_ストーリーズ/jpg/story_0103_1_お知らせ.jpg",
+     "sha256": "d06d3bfdb9df2240bb3dfadf2ad91e74e05b057bf14d4b3568105af795c7fbb4"
+    }
+   ],
    "caption": "",
    "alts": [],
    "checks": [
@@ -1228,9 +596,7 @@
     "https://www.city.itabashi.tokyo.jp/kosodate/teate/ninshin/1004615.html": [],
     "https://www.city.itabashi.tokyo.jp/kosodate/hitorioya/1060653.html": []
    },
-   "blockers": [
-    "JPEGがない：story_0103_1_お知らせ.jpg（render.py を実行）"
-   ]
+   "blockers": []
   },
   {
    "date": "2027-01-03",
@@ -1241,7 +607,12 @@
    "story": "story_0103_2_質問箱",
    "type": "story",
    "manual": true,
-   "images": [],
+   "images": [
+    {
+     "path": "2026-12-28〜2027-01-03_ストーリーズ/jpg/story_0103_2_質問箱.jpg",
+     "sha256": "13e3679e1cffe6da1974561266a41edb6a7b4eb4091a61190a328697fe536077"
+    }
+   ],
    "caption": "",
    "alts": [],
    "checks": [
